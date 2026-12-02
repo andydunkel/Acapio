@@ -38,7 +38,7 @@ Als Belohnung für diese „völlig sichere“ und streng vertrauliche Gefällig
 >
 > It is my great pleasure to write you this letter. Within the Department of Minerals & Energy where I work as a Director of Audit and Project Implementation, I have in my possession an overdue payment in US funds. The said funds represent certain percentage of the total contract value executed on behalf of my Department by a foreign contracting firm, which, I the official over-invoiced to the amount of US$10.500, 000.00 (Ten Million Five Hundred Thousand US Dollars). Though the actual contract cost has been paid to the original contractor, leaving the excess balance unclaimed.
 >
-> Since the present elected Government is determined to pay foreign contractors all debts owed, so as to maintain good relationship with foreign governments and non-government agencies, we included our bills for approvals with the Department of Finance and the South Africa Reserve Bank (SARB). I am seeking your assistance to front as beneficiary of the unclaimed funds, since I am not allowed to operate foreign accounts.
+> Since the present elected Government is determined to pay foreign contractors all debts owed, so as to maintain good relationship with foreign governments and non-government agencies, we included our bills for approvals with the Department of Finance and the South Africa Reserve Bank (SARB). I am seeking your assistance to front as beneficiary of the unclaimed funds, since I am not allowed to operatexed foreign accounts.
 >
 > Details and change of beneficiary information upon application for claim to reflect payment and approvals will be secured on behalf of you/your Company. I have to propose that should you be willing to assist me in this transaction your share as compensation will be (35%), and the balance of (65%) will be for me.
 >
@@ -56,4 +56,51 @@ Alles schon und gut, aber Hugo, unser fescher Dackel-Besitzer aus Wanne-Eickel, 
 
 > My english is not so good. who are you?
 
-Wir warten dann mal ab, was ob die Scammer die Übersetzungsmaschine anwerfen werden.
+## Update vom 27. November: 100 Prozent seriös, bitte Telefonnummer 📞
+
+Der angebliche **Anthony Kuku** antwortet nun von **`akuku46@hotmail.com`**. Hugos Hinweis auf seine schlechten Englischkenntnisse? **Ignoriert!** Statt einer verständlichen Erklärung gibt es noch mehr englisches Behördenvokabular – und die Bitte um seine Telefonnummer. Millionen verschieben: kein Problem. Auf den Empfänger eingehen: offenbar außerhalb des Budgets.
+
+{{< accordion title="Vollständige Antwort vom 27. November anzeigen" >}}
+> Dear Hugo,
+>
+> Thanks you very much for your prompt response and also I need your telephone number.
+>
+> I am giving you  an assurance to you that this transaction is 100% legitimate and it abides to international funds transfer regulations and please do not betray the trust I am placing on you.
+>
+> I need your full co-operation in this transaction to ensure the successful completion of the transfer to your designated account.
+>
+> NOTE: That it can either be the Private or Company account as every International modality would be strictly adhered to, in the completion of the remittance thereof. An application will be submitted on your behalf at the Department of Finance, requesting for the approval to transfer the fund according to the provisions and regulations of the foreign payment act of 2009.
+>
+> As soon as the authorization approvals are issued by the Department of Finance, all the approval documentation will be made available to you as an evidence of the legitimacy of the fund, and pursuance of the financial administration code of conduct rules and the paying bank  will have all the necessary powers to transfer the fund to the designated account overseas.
+>
+> There will also be a certification verifying that the payment amount to you does not contravene the money laundering laws enacted in accordance with the International Monetary Fund (IMF) / South African standard practice, and that the money has no link to terrorism and other vices specified therein.
+>
+> A direct communication channel will be opened between the paying bank here and your bank in your country or any other country, to intimate the properly about the purpose and reason of the remittance into the
+> account provided.
+>
+> This is to ascertain the origin and source of fund into the shores of the nation, and prevent any delay in the deposit of the transfer to the nominated account. At the conclusion of the fund deposit into your account, there will not be any question from your bank or financial regulatory agency in your country regarding the transaction, because every requirement would be met, and clearly followed.
+>
+> Questions or suggestion are most warmly welcomed any time.
+> I wait your urgent response.
+>
+> Mr. Anthony Kuku
+{{< /accordion >}}
+
+Finanzbehörde, Bankabstimmung, Geldwäschebescheinigung: viele Versprechen, **keine neuen Belege**. Erst soll Hugo Geld aus einer absichtlich überhöhten Regierungsrechnung außer Landes schaffen, jetzt sei alles „100% legitimate“. Ein Zertifikat als moralische Waschmaschine. 🧼
+
+**Warum die Telefonnummer?** Sie könnte Anrufe oder WhatsApp-Nachrichten ermöglichen, um Vertrauen aufzubauen und direkter Druck zu machen. Ihre Herausgabe könnte zudem Mitmachbereitschaft signalisieren. Der konkrete Zweck bleibt offen.
+
+**Geld verlangt diese Mail noch nicht.** Die angekündigten Genehmigungen könnten spätere Gebühren vorbereiten; belegt ist das bislang nicht. Für Betroffene gilt: keine private Telefonnummer oder Kontodaten herausgeben und kein Geld für angebliche Freigaben zahlen.
+
+## Hugo fragt nach: Englisch am Telefon bleibt Englisch 📞
+
+Hugos nächste Antwort bleibt bei der bislang ungelösten Sprachfrage. Auch ein Telefon macht aus englischem Behördenkauderwelsch schließlich keine verständliche Erklärung:
+
+> Hallo Herr Kuku,
+>
+> ich hatte doch geschrieben, dass mein Englisch nicht so gut ist. Jetzt haben Sie noch mehr auf Englisch geschrieben. Ich verstehe leider immer noch nicht, was ich eigentlich machen soll.
+>
+> Können Sie mir das bitte kurz auf Deutsch erklären? Und wofür brauchen Sie meine Telefonnummer? Wenn Sie mich auf Englisch anrufen, verstehen wir uns ja wieder nicht.
+>
+> Viele Grüße\
+> Hugo

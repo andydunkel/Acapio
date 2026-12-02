@@ -301,3 +301,53 @@ Hugo bleibt hilfsbereit und will die angebliche Rückerstattung direkt bei seine
 > Viele Grüße  
 > Hugo
 
+## Die Bank ist verärgert – die Fantasiemillionen haben Gefühle 😤💸
+
+Bislang sollte Hugo vor allem dankbar sein. Jetzt soll er offenbar auch noch ein schlechtes Gewissen bekommen. Die angebliche „Maureen Hinckley“ meldet sich mit einer Beschwerde aus der vermeintlichen Bankzentrale:
+
+> Hallo Hugo, ich habe kurz zuvor einen Anruf von der Bank bezüglich Ihrer Zahlung erhalten. Man ist dort verärgert darüber, dass Sie die für die Überweisung Ihrer Spende notwendige Zahlung verzögert haben. Außerdem beanstandet man Ihre angebliche Zahlung von 800 Euro, da diese noch nicht eingegangen ist. Die Bank hat zugesagt, Ihre Transaktion zu stornieren, da sie Ihre Zahlung nicht bestätigen kann. Vielen Dank.
+
+Eine Bank, die persönlich bei der angeblichen Spenderin anruft, um sich über einen zu langsam zahlenden Spendenempfänger aufzuregen: Kundenservice mit angeschlossener Beschwerdetherapie. Offenbar sitzt dort die gesamte Belegschaft vor dem Kontoauszug und wartet beleidigt auf Hugos 800 Euro.
+
+**Einen Beleg für diesen Anruf gibt es nicht.** Welche Bank hier überhaupt verärgert sein soll, bleibt ebenfalls offen. Aber Hauptsache, irgendwo trägt jemand Krawatte und macht Druck.
+
+Die behauptete Verärgerung soll Druck machen: Hugo soll sich für die Verzögerung verantwortlich fühlen und endlich bezahlen!
+
+Dass die 800 Euro nicht eingegangen sind, überrascht uns dagegen wenig: **Hugo hat weiterhin keinen Cent überwiesen.**
+
+## „Du bist also ein Betrüger?“ – die Selbstreflexion nimmt die falsche Ausfahrt 🪞
+
+Danach wird die Korrespondenz deutlich kürzer:
+
+> Du bist also ein Betrüger?
+
+Gerade noch „Ihre Zahlung“, jetzt plötzlich „Du“. Mit dem ausbleibenden Geldeingang ist offenbar auch das Budget für höfliche Anrede gestrichen worden.
+
+## Empört, aber weiterhin kassierbereit
+
+Ganz abschreiben möchte man den vermeintlichen Betrüger dann allerdings doch nicht. Die nächste Nachricht lautet:
+
+> Hallo, haben Sie meine Nachricht erhalten und wann erfolgt die Zahlung?
+
+Erst soll die Transaktion storniert werden, dann wird Hugo als Betrüger beschimpft, anschließend fragt man wieder nach dem Zahlungstermin. Die moralische Empörung hält offenbar genau bis zur nächsten Chance auf 800 Euro.
+
+**Die Reihenfolge bleibt der entscheidende Warnhinweis: Hugo soll echtes Geld schicken, um angeblich Geld geschenkt zu bekommen.** Daran ändern weder eine beleidigte Fantasiebank noch persönliche Vorwürfe etwas. Die 550.000 Dollar bleiben ein Versprechen. Die Zahlungsaufforderungen sind dagegen erstaunlich ausdauernd.
+
+## Hugos Lösung: Gebühren abziehen, Rest überweisen 💡
+
+Hugo ist etwas geknickt über den Betrugsvorwurf, hat aber einen pragmatischen Vorschlag: Wenn die Gebühren die Auszahlung blockieren, könnte die angebliche Bank sie doch einfach von der Spende abziehen. Sogar Waldis Ansprüche an die Buchhaltung halten sich in Grenzen:
+
+> Hallo Frau Hinckley,
+>
+> also jetzt bin ich aber schon etwas geknickt. Erst möchten Sie mir eine Spende schenken, dann nennen Sie mich einen Betrüger und anschließend fragen Sie wieder nach Geld. Da weiß ich langsam nicht mehr, ob ich mich bedanken oder beschweren soll.
+>
+> Welche Bank hat Sie denn angerufen? Meine oder Ihre? Und was genau soll jetzt storniert werden?
+>
+> Ich hätte einen einfachen Vorschlag: Ziehen Sie die gesamten 1.457 Euro direkt von den 550.000 Dollar ab und überweisen Sie mir den Rest. Mit den verschiedenen Währungen kennt Ihre Bank sich bestimmt aus. Dann müssen wir nicht weiter auf die 800 Euro warten und niemand braucht mehr verärgert zu sein.
+>
+> Mir reicht auch eine etwas kleinere Spende. Waldi kontrolliert den Kontoauszug ohnehin nicht.
+>
+> Können Sie das bitte mit Ihrer Bank klären?
+>
+> Viele Grüße  
+> Hugo
