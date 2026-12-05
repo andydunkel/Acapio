@@ -351,3 +351,32 @@ Hugo ist etwas geknickt über den Betrugsvorwurf, hat aber einen pragmatischen V
 >
 > Viele Grüße  
 > Hugo
+
+## Wieder Rosen statt Vorwürfe – Hauptsache, die 800 Euro kommen 🌹💸
+
+Eben noch war Hugo ein „Betrüger“, jetzt gibt es wieder Gottes Segen und Herzchen. Die angebliche „Maureen“ wird versöhnlich und greift Hugos Angebot auf, zunächst 800 Euro zu zahlen:
+
+> Hallo, ich wollte Ihnen nur mitteilen, dass Sie die 800 € gerne einzahlen können, falls Sie über diese 800 € verfügen. Sobald Sie den Restbetrag haben, überweisen Sie ihn bitte umgehend, damit Ihre Spende automatisch Ihrem Bankkonto gutgeschrieben wird.
+>
+> Bitte teilen Sie mir mit, ob Sie die Hälfte des Betrags überweisen können. In diesem Fall würden wir uns freuen, wenn Sie uns zusichern, den Restbetrag umgehend zu überweisen, sobald Sie ihn zur Verfügung haben.
+>
+> Vielen Dank und Gottes Segen für Sie und Ihre Familie. 🌹❤️🥰
+
+Welche Bank angerufen hat, was storniert werden soll und warum die Gebühren nicht einfach von der Spende abgezogen werden können? Weiterhin keine Antwort. Dafür hängt Hugos deutsche Anfrage in der Antwort **auf Englisch übersetzt** – inklusive Waldi. Vermutlich hilft ein Übersetzungswerkzeug oder möglicherweise ein KI-Tool mit.
+
+Die angeblich verärgerte Bank ist ebenfalls vergessen. Jetzt soll Hugo freundlich anzahlen und den Rest verbindlich zusagen. **Der Ton wird wärmer, die Forderung bleibt: echtes Geld vorab für eine bloß versprochene Spende.** Rosen und Herzchen machen daraus kein Geschenk.
+
+### Hugos Antwort: zwei Banken und ein Kriminalfall 🏦
+
+Hugo gibt sich nun verunsichert und erzählt von einer durch seine Bank gestoppten Überweisung. Die angebliche Stornierung gehört zu seiner gespielten Geschichte: **Tatsächlich wurde weiterhin kein Geld überwiesen.**
+
+> Hallo Frau Hinckley,
+>
+> ich war inzwischen bei meiner Bank. Dort hat man mir gesagt, dass die Zahlung storniert wurde. Wegen der Bankverbindung im Ausland und vieler Betrugsfälle sei man vorsichtig geworden und habe die Überweisung gestoppt.
+>
+> Jetzt bin ich ehrlich gesagt total verunsichert. Meine Bank warnt mich vor Betrug, und Sie hatten mich auch schon einen Betrüger genannt. Dabei wollte ich doch nur eine Spende bekommen und nicht zwischen zwei Banken einen Kriminalfall aufmachen.
+>
+> Können Sie mir das bitte in Ruhe beantworten? Ich möchte erst verstehen, was hier passiert, bevor ich noch einmal etwas überweise.
+>
+> Viele Grüße  
+> Hugo

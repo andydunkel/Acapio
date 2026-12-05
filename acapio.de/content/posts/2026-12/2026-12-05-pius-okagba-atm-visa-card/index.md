@@ -1,0 +1,79 @@
+---
+title: "ATM-Karten-Scam: 5,75 Millionen Dollar und ein Reverend im Terminstress"
+params:
+  author: Andy
+date: "2026-12-05"
+draft: false
+featured: true
+toc: true
+tags:
+  - "Scam"
+  - "Scambaiting"
+  - "Vorschussbetrug"
+categories:
+  - "Scam"
+thumbnail: "atm.webp"
+url: "posts/2026-12-05-pius-okagba-atm-visa-card"
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Sein angeblicher Assistent Williams Fred soll den Versand übernehmen – und verlangt dafür persönliche Daten. Hugo fragt erst einmal nach der Legalität."
+---
+
+Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
+
+Der soll zunächst Hugos vollständigen Namen, Telefonnummer und Postanschrift bekommen. Einen Nachweis für das Guthaben gibt es nicht. Hugo hat bereits eine Antwort geschrieben: Bevor er seine Adresse herausgibt, möchte er wissen, warum ihn der Geldsegen nicht ins Gefängnis bringt.
+
+![Symbolbild: Ein Fuchs bedient einen Geldautomaten, aus dem Geldscheine kommen.](/atm.webp)
+
+## Die erste Mail: „Your ATM Visa Card is Ready“
+
+Als Absender erscheint **Pius Okagba** mit der Adresse **`akunwatarget@gmail.com`**. Unterschrieben ist die Nachricht mit **„Rev. Okagba Pius“** und einer weiteren Adresse: **`okagbapius@live.com`**. Für den angeblichen Assistenten **Mr. Williams Fred** wird **`wfred9659@gmail.com`** genannt.
+
+Das sind die im Kontakt verwendeten Namen und Adressen; wer tatsächlich dahintersteckt, belegt die Mail nicht. Auch die Erwähnung von Visa ist kein Nachweis für eine Beteiligung des Unternehmens.
+
+{{< accordion title="Vollständige E-Mail anzeigen" >}}
+> Hello Dear,
+>
+> Good day and how are you today? I hope all is well with you and your family? I am using this great opportunity to inform you that this multi-million-dollar business that we both are working on has been finally concluded with the assistance of another partner from Iceland who financed the transaction to a logical conclusion. Due to your effort, sincerity you showed during the transaction even though it was the unfinished transfer of funds into your account due to one reason or the other, and for my kind gesture. I have left an ATM Visa Card for you worth $5,750.000  Five Million Seven Hundred Fifty Thousand United States Dollars Only, To show my appreciation for your past assistance I must confess that you are truly a humble and sincere person.
+>
+> However, I will gladly appreciate hearing that you have received your ATM Visa Card. It will be a great honor to me because you deserve it.
+> and due to my new business establishment with my new partner, I will be very busy for a very long time kindly contact my assistance Mr. Williams Fred  With the below information to enable him to negotiate with the shipping company for the delivery of your ATM  Visa Card to you without any delay,
+>
+> Contact person: Mr. Williams Fred\
+> Email: ( wfred9659@gmail.com
+>
+> Therefore you should send him your full Name and telephone number/your correct mailing address where you want him to send the ATM Visa Card to you. This information is what will enable him to deliver the ATM Visa Card to you. as I have left instructions on your behalf.
+> Thanks for your past effort and God bless you and your family.
+>
+> Regards,\
+> Rev. Okagba Pius\
+> okagbapius@live.com
+{{< /accordion >}}
+
+## Viel Dankbarkeit, wenig Geschäft, erste Datenbestellung
+
+Die Mail tut so, als gäbe es bereits eine gemeinsame Vorgeschichte. Welches Geschäft? Welche Mithilfe? Warum scheiterte die frühere Überweisung? Dazu gibt es nur „one reason or the other“ – sinngemäß: irgendein Grund halt. Für 5,75 Millionen Dollar erstaunlich schlanke Buchhaltung.
+
+Statt überprüfbarer Angaben folgen Komplimente über Hugos Ehrlichkeit und Bescheidenheit. Dann wechselt der Kontakt zum angeblichen Assistenten, der mit einer nicht benannten Versandfirma verhandeln soll. **Konkret verlangt werden bislang Name, Telefonnummer und Postanschrift. Eine Zahlung wird noch nicht gefordert.**
+
+Das passt als Einstieg zu einem möglichen **Vorschussbetrug**: Eine große Summe wird versprochen, später sollen vor der Auszahlung angebliche Kosten bezahlt werden. Die [Polizeiliche Kriminalprävention beschreibt dieses Muster bei falschen Geldversprechen](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/), etwa mit vorgeschobenen Transport- oder Versicherungsgebühren. Ob hier eine solche Forderung folgt, bleibt offen. Der angekündigte Versand böte dafür jedenfalls einen passenden Vorwand.
+
+## Hugo fragt: Millionen ja, aber bitte ohne Gefängnis 🔒
+
+Hugos Antwort richtet sich an den angeblichen Assistenten Williams Fred. Der alte BMW und Hund Bodo hätten Verwendung für das Geld. Vorher stehen allerdings zwei kleine Fragen im Raum: Ist das legal, und geht das Ganze auch auf Deutsch?
+
+> Hello Mr. Williams,
+>
+> Rev. Pius say I must write you because of the ATM Visa Card with 5.750.000 Dollar.
+>
+> I am very interested! I need money for my old BMW and my dog Bodo.
+>
+> But I have big problem: Is this legal? It sounds a little bit illegal. I am honest German man and I want no trouble with Polizei or Finanzamt. Before I give you my address, please explain why I not go to prison for this money.
+>
+> Also my English is not so good, I am from Germany. Can we write in German please?
+>
+> Many greetings,
+>
+> Hugo
+
+## Was tun? Die Adresse bleibt zu Hause
+
+Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/). 

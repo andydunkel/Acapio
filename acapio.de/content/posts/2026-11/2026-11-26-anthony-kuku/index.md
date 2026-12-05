@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "money.webp"
 url: "posts/2026-11-26-anthony-kuku"
-summary: "Ein angeblicher Anthony Kuku verspricht 35 Prozent von 10,5 Millionen US-Dollar. Dafür soll der Empfänger als Begünstigter nicht beanspruchter Gelder auftreten."
+summary: "Ein angeblicher Anthony Kuku verspricht 35 Prozent von 10,5 Millionen US-Dollar und verlangt Hugos Bankdaten. Die Sprachfrage soll Google lösen – Hugo macht daraus einen mongolischen Hühnerhandel."
 ---
 
 Ein angeblicher Anthony Kuku verspricht 35 Prozent von 10,5 Millionen US-Dollar. Dafür soll der Empfänger als Begünstigter nicht beanspruchter Gelder auftreten.
@@ -101,6 +101,74 @@ Hugos nächste Antwort bleibt bei der bislang ungelösten Sprachfrage. Auch ein 
 > ich hatte doch geschrieben, dass mein Englisch nicht so gut ist. Jetzt haben Sie noch mehr auf Englisch geschrieben. Ich verstehe leider immer noch nicht, was ich eigentlich machen soll.
 >
 > Können Sie mir das bitte kurz auf Deutsch erklären? Und wofür brauchen Sie meine Telefonnummer? Wenn Sie mich auf Englisch anrufen, verstehen wir uns ja wieder nicht.
+>
+> Viele Grüße\
+> Hugo
+
+## Kuku empfiehlt Google: Übersetzen Sie sich Ihre Millionen selbst
+
+Der angebliche Anthony Kuku bleibt beim Englischen. Für die Verständigung sei schließlich Google zuständig:
+
+{{< accordion title="Vollständige neue Nachricht von Anthony Kuku anzeigen" >}}
+> Dear Hugo ,
+>
+> Thanks for your mail. if I send you mail go to google and use translate and use translate Germany to English then you will understand whatever I send you because this how I used it to understand what you sent to me. like I told you this fund is over contract invoice funds and is 100% free risk and we have to get all the paperwork first before any transfer take place to your nominated bank account, but I will get all the paperwork done before any transfer. And the funds will transfer through bank-to-bank transfer.
+>
+> So, provide your full banking details to enable me submit application of claim on your behalf. so, I need you to send the following information to me immediately to enable me submit an application of claim on your behalf.
+>
+> The information I need are below:\
+> Bank Name\
+> Bank Account Number\
+> Beneficiary\
+> Bank address\
+> Bank Swift Code
+>
+> I wait for your swift response.
+>
+> Regards,\
+> Mr. Anthony Kuku
+{{< /accordion >}}
+
+Für die angeblichen Millionen erledigt er sämtliche Papiere, aber für eine deutsche Antwort reicht der Service nicht. Stattdessen wieder **„100% free risk“**, jetzt verbunden mit einer konkreten Forderung: Bankname, Kontonummer, Kontoinhaber, Bankadresse und SWIFT-Code, also die internationale Bankkennung. **Nachweise für die behaupteten Gelder liefert auch diese Mail nicht.** Dafür sollen die Kontodaten „immediately“ her. Das Vertrauen wird weiterhin behauptet, die Daten werden schon mal bestellt.
+
+## Hugos Antwort: Nimmt die Sparkasse lebende Hühner an? 🐔
+
+Gut, dann übersetzen wir eben. Für Hugos Antwort machen wir aus den Millionen bewusst einen **mongolischen Hühnerhandel**. Der Aufbau bleibt verdächtig vertraut – einschließlich Bankadresse und dringender Rückmeldung:
+
+> Guten Tag Herr Kuku,
+>
+> ich habe Ihren Rat befolgt und Ihre Nachricht mit Google übersetzt. Dabei ist Folgendes herausgekommen:
+>
+> > Lieber Hugo,
+> >
+> > Danke für Ihre Post. Wenn ich Ihnen Post sende, gehen Sie zu Google und benutzen Sie Übersetzung von Deutschland nach Englisch, dann werden Sie alles verstehen, was ich Ihnen schicke, denn so habe ich auch verstanden, was Sie mir geschickt haben.
+> >
+> > Wie ich Ihnen bereits sagte, handelt es sich bei diesem Bestand um überzählige Vertragshühner aus Rechnungsbeständen auf dem mongolischen Viehmarkt. Die Hühner sind zu 100 % frei von Risiko und müssen zunächst alle Papiere bekommen, bevor eine Übertragung auf Ihre benannte Bank stattfinden kann. Ich werde sämtliche Hühnerpapiere vor der Übertragung erledigen. Die Hühner werden anschließend von Bank zu Bank übertragen.
+> >
+> > Stellen Sie deshalb Ihre vollständigen Bankangaben bereit, damit ich den Antrag auf Beanspruchung der Hühner in Ihrem Namen einreichen kann. Ich benötige die folgenden Informationen sofort, damit ich Ihren Anspruch auf dem mongolischen Viehmarkt anmelden kann.
+> >
+> > Die Informationen, die ich brauche, sind unten:
+> >
+> > Name der Bank\
+> > Bankkontonummer\
+> > Begünstigter Hühnerempfänger\
+> > Bankadresse für die Anlieferung\
+> > Schneller Code der Bank
+> >
+> > Ich warte auf Ihre schnelle Antwort.
+> >
+> > Grüße,\
+> > Herr Anthony Kuku
+>
+> Jetzt bin ich etwas durcheinander.
+>
+> Ich möchte grundsätzlich Hühner auf dem mongolischen Viehmarkt kaufen, aber wie viele bekomme ich denn überhaupt? Und ist mit „Bank“ meine Sparkasse gemeint oder die Holzbank vor unserem Hühnerstall?
+>
+> Die Bankadresse könnte ich Ihnen nennen, allerdings nimmt die Sparkasse meines Wissens keine lebenden Tiere an. Muss ich dort vorher einen Termin vereinbaren? Ich möchte ungern, dass die Hühner während der Mittagspause vor der verschlossenen Filiale stehen.
+>
+> Außerdem verstehe ich den „schnellen Code“ nicht. Ist das ein Kennwort, auf das die Hühner hören?
+>
+> Bitte erklären Sie mir zunächst, wie viele Hühner es sind, was sie kosten und ob ein Hahn dabei ist. Ich möchte erst die Hühnerfrage klären, bevor ich meine Bank damit beschäftige.
 >
 > Viele Grüße\
 > Hugo
