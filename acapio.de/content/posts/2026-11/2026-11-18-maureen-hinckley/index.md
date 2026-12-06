@@ -380,3 +380,44 @@ Hugo gibt sich nun verunsichert und erzählt von einer durch seine Bank gestoppt
 >
 > Viele Grüße  
 > Hugo
+
+## „Keinesfalls Betrug“ – sagt die Zahlungsaufforderung 💸
+
+„Maureen“ erklärt den Betrugsvorwurf nun mit angeblichen Überweisungszeiten von ein bis zwei Stunden weltweit. Warum eine ausbleibende Zahlung Hugo zum Betrüger machen soll? Unklar. Aber das sei ohnehin „nicht das eigentliche Thema“. Richtig, die Kasse wartet.
+
+{{< accordion title="Vollständige Antwort der angeblichen Maureen anzeigen" >}}
+> Hallo Hugo,
+>
+> ich verstehe alles, was Sie gesagt haben. Ich möchte Ihnen zudem erklären, warum meine Bank Sie als Betrüger bezeichnete und annahm, dass Ihre Zahlung nicht bestätigt sei: Bei meiner Bank dauert es ein bis zwei Stunden, bis eine Überweisung auf einem beliebigen Konto weltweit verbucht wird. Aber das ist im Moment nicht das eigentliche Thema. Sie baten um etwas mehr Geduld, damit Sie den Gesamtbetrag von 1.457 € aufbringen können – dem haben wir zugestimmt. Bitte teilen Sie uns jedoch mit, wann genau Ihnen die 1.457 € zur Verfügung stehen, damit wir Ihre Spende umgehend abwickeln können.
+>
+> Bei dieser Transaktion ist gegenseitiges Vertrauen die Grundlage; Sie brauchen sich keinerlei Sorgen zu machen. Sobald Sie den erforderlichen Spendenbetrag eingezahlt haben, wird er Ihnen problemlos überwiesen – es gibt also keinen Grund zur Sorge.
+>
+> Es handelt sich keinesfalls um einen Betrug; meine Bank ist absolut seriös. Machen Sie sich keine Gedanken über die Überweisung: Sie erhalten Ihre Spende noch am selben Tag, an dem Ihre Zahlung bestätigt wird.
+>
+> Wenn Sie die Zahlung bis Montag – oder idealerweise noch heute – über Ihre Online-Banking-App auf Ihrem Smartphone vornehmen, ist bis Montag alles erledigt. Vertrauen Sie mir.
+>
+> Soll ich Ihnen also noch einmal die Zahlungsdaten für die Einzahlung der 1.457 € zukommen lassen?
+>
+> Vielen Dank – wir erwarten Ihre Rückmeldung.
+{{< /accordion >}}
+
+Hugo wollte erst Antworten. Daraus macht die Absenderin kurzerhand eine Bitte um mehr Zeit zum Geldbeschaffen. **Warum die 1.457 Euro nicht einfach von der Spende abgezogen werden können, bleibt unbeantwortet.**
+
+Dafür sei alles „absolut seriös“ und „keinesfalls […] Betrug“. Das Prüfsiegel stellt die Zahlungsaufforderung sich offenbar selbst aus. Bezahlen soll Hugo bis Montag, idealerweise noch heute – Vertrauen hat wohl eine erstaunlich kurze Haltbarkeit.
+
+### Hugo fragt nach: Geht die Vorkasse auch auf Deutsch? 🏦
+
+Hugo kündigt einen weiteren Bankbesuch für Montag an und fragt nach einer deutschen Bankverbindung:
+
+> Hallo Frau Hinckley,
+>
+> vielen Dank für Ihre Erklärung. Am Montag gehen wir noch einmal zur Bank und lassen die 1.457 Euro überweisen. Mit der Banking-App möchte ich das lieber nicht selbst machen, nach dem ganzen Durcheinander bin ich doch etwas unsicher.
+>
+> Haben Sie vielleicht auch eine deutsche Bankverbindung? Wir haben noch nie Geld ins Ausland überwiesen. Auf ein deutsches Konto wäre mir das deutlich lieber, dann kann meine Bank hoffentlich auch nicht wieder etwas beanstanden.
+>
+> Bitte geben Sie mir vor Montag Bescheid, welche Zahlungsdaten ich mitnehmen soll.
+>
+> Viele Grüße  
+> Hugo
+
+Ob die angeblich weltweit bestens vernetzte Spendenbank auch eine deutsche Bankverbindung aus dem Hut zaubert, schauen wir mal! Im besten Fall haben die Scammer etwas mehr Arbeit mit dem Besorgen einer neuen Bankverbindung.
