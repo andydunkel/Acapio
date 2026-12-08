@@ -28,11 +28,11 @@
 ## Redaktionelle Sorgfalt
 
 - Erfinde keine Fälle, Dialoge, Zitate, Quellen, Screenshots, technischen Befunde oder Täterdetails.
-- Trenne nachprüfbare Tatsachen, plausible Einschätzungen und offene Fragen klar voneinander.
+- Trenne nachprüfbare Tatsachen, plausible Einschätzungen und offene Fragen klar voneinander. Nutze dafür präzise Wortwahl und den Kontext; nicht jede offene Frage braucht einen eigenen Absicherungsabsatz.
 - Prüfe zeitabhängige oder sicherheitsrelevante Aussagen anhand aktueller, möglichst primärer Quellen und verlinke diese direkt.
 - Übernimm Behauptungen aus Scam-Nachrichten nicht als Tatsachen. Kennzeichne Rollen, Namen, Firmen und Dokumente als angeblich oder gefälscht, wenn dies nicht zweifelsfrei belegt ist.
 - Bezeichne identifizierbare Personen nicht ohne belastbare Grundlage als Täter. Nutze im Zweifel Formulierungen wie „mutmaßlich“, „angeblich“ oder „Hinweise auf einen Betrugsversuch“.
-- Vermeide lange, wiederkehrende Standardabsätze, die lediglich erklären, dass Namen, Rollen oder Kontaktdaten keine bewiesene Täteridentität darstellen. Integriere diese Absicherung möglichst kurz und natürlich in die konkrete Einordnung.
+- Vermeide lange, wiederkehrende Standardabsätze über fehlende Belege, ungeklärte Echtheit oder nicht bewiesene Täteridentitäten. Eine knappe Einordnung an passender Stelle genügt meist. Wiederhole sie nur, wenn neue Informationen die Bewertung verändern oder eine konkrete Verwechslungsgefahr entsteht. Zeige anschließend die Masche und ihre Widersprüche, statt immer wieder aufzuzählen, was sich nicht beweisen lässt.
 - Ein knapper Hinweis wie „Ob hinter dem Namen tatsächlich ein Anwalt steckt, belegt die Mail nicht“ genügt meist, wenn keine reale oder bekannte Person verwechselt werden könnte. Ausführlichere Abgrenzungen sind vor allem nötig, wenn reale Personen, Unternehmen oder möglicherweise missbrauchte Identitäten betroffen sind.
 - Zitiere fremde Inhalte nur so weit, wie es für Analyse, Einordnung und Beleg erforderlich ist.
 

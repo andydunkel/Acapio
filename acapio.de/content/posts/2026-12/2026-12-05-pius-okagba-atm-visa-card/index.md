@@ -14,12 +14,12 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Sein angeblicher Assistent Williams Fred soll den Versand übernehmen – und verlangt dafür persönliche Daten. Hugo fragt erst einmal nach der Legalität."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Auf Hugos Fragen folgen weitere Datenforderungen, Weihnachtszeitdruck und das Foto einer abgenutzten Karte als vermeintlicher Beweis."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
 
-Der soll zunächst Hugos vollständigen Namen, Telefonnummer und Postanschrift bekommen. Einen Nachweis für das Guthaben gibt es nicht. Hugo hat bereits eine Antwort geschrieben: Bevor er seine Adresse herausgibt, möchte er wissen, warum ihn der Geldsegen nicht ins Gefängnis bringt.
+Der soll zunächst Hugos vollständigen Namen, Telefonnummer und Postanschrift bekommen. Hugo hat bereits eine Antwort geschrieben: Bevor er seine Adresse herausgibt, möchte er wissen, warum ihn der Geldsegen nicht ins Gefängnis bringt.
 
 ![Symbolbild: Ein Fuchs bedient einen Geldautomaten, aus dem Geldscheine kommen.](/atm.webp)
 
@@ -74,6 +74,56 @@ Hugos Antwort richtet sich an den angeblichen Assistenten Williams Fred. Der alt
 >
 > Hugo
 
+## Die Antwort: Keine Erklärung, dafür Weihnachtsstress 🎄
+
+Auf Hugos Fragen folgt diese Nachricht – weiterhin auf Englisch und nun unterschrieben mit **„Secretary Mr. Gabriel“**:
+
+> Dear Hugo, your ATM visa card is ready and has been deposited for delivery. You have to forward your delivery address and also send your full information. Remember that it's Christmas season so we don't wait too long.\
+> Thanks\
+> Secretary\
+> Mr. Gabriel
+
+Ob das Ganze legal ist? Keine Antwort. Warum Hugo wegen der Millionen keinen Ärger bekommen soll? Ebenfalls keine Antwort. Stattdessen sei die Karte bereits zur Auslieferung hinterlegt, Hugo solle seine **Lieferadresse und „full information“**, also vollständige Angaben, schicken. Was genau damit gemeint ist, bleibt offen. Der Datenhunger ist konkret, die Erklärung dazu saisonal ausverkauft.
+
+Auch beim Personal gibt es Bewegung: Angeschrieben wurde der angebliche Assistent **Williams Fred**, unterschrieben hat nun **Mr. Gabriel** als angeblicher Sekretär. Warum der Name wechselt, erklärt die Nachricht nicht. Für ein Millionengeschenk erstaunlich viele Zuständige und erstaunlich wenig Zuständigkeit für Rückfragen.
+
+Als Drängelkulisse muss Weihnachten herhalten: Man könne nicht zu lange warten. Einen konkreten Termin nennt die Mail nicht. Hugo soll offenbar schneller Daten liefern, statt weiter nachzufragen. **Eine Zahlung wird auch in dieser Antwort noch nicht verlangt.**
+
+## Der Fotobeweis: Millionen auf abgeranztem Plastik 💳
+
+Zur Nachricht gehört außerdem dieses Foto der angeblich für Hugo bereitliegenden Karte:
+
+![Abgenutzte Visa-Karte ohne sichtbaren Namen oder Kartennummer auf einer DHL-Unterlage.](/posts/2026-12-05-pius-okagba-atm-visa-card/atm_foto.webp)
+
+Na bitte, wenn das kein überzeugender Millionennachweis ist: eine abgeranzte Karte auf einer gelben DHL-Unterlage. **Chip, Visa-Logo und „Debit Gold“ sind sichtbar. Ein Name, eine Kartennummer oder ein Gültigkeitsdatum sind auf der gezeigten Vorderseite nicht erkennbar.** Die persönliche Widmung für Hugo hat sich offenbar zusammen mit Teilen der Oberfläche verabschiedet.
+
+Die Botschaft ist simpel: Karte da, Geld da, jetzt bitte die Adresse. **Zwischen dem fotografierten Plastik und den versprochenen 5,75 Millionen Dollar liegt allerdings weiterhin nur die Fantasie des Absenders.** Das Visa-Logo soll offenbar die Überzeugungsarbeit erledigen, für die im Mailtext keine Zeit war.
+
+Die gelbe DHL-Unterlage rundet die Inszenierung ab: Die Karte wirkt schon halb verschickt, obwohl Hugo seine Lieferadresse erst noch nennen soll. Internationale Logistik, Abteilung Tischdekoration.
+
+Hugos Fragen bleiben währenddessen liegen. Statt einer Erklärung bekommt er ein Bild und eine neue Aufforderung, endlich Daten zu liefern.
+
+## Hugo fragt nach: Gebrauchte Karte, frische Millionen?
+
+Hugo hakt beim Namenswechsel und beim Zustand der Karte nach. Seine eigentliche Sorge bleibt aber dieselbe: Weihnachten mit Bodo statt mit der Polizei. Seine nächste Antwort:
+
+> Hallo Herr Gabriel,
+>
+> ich dachte, ich schreibe mit Herrn Williams. Sind Sie sein Weihnachtsvertreter?
+>
+> Danke für das Foto. Die Karte sieht schon ziemlich gebraucht aus. Ist das eine gebrauchte Million oder ist das Geld noch frisch? Ich sehe auch meinen Namen nicht. Woher weiß der Geldautomat dann, dass ich Hugo bin?
+>
+> Meine Frage haben Sie leider vergessen: Warum bekomme ich diese Millionen, und ist das legal? Ich möchte Weihnachten bei meinem Hund Bodo verbringen und nicht bei der Polizei.
+>
+> Bitte erklären Sie mir das auf Deutsch, bevor wir mit der Adresse weitermachen.
+>
+> Viele Grüße\
+> Hugo
+
 ## Was tun? Die Adresse bleibt zu Hause
 
-Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/). 
+Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).
+
+## Fazit: Das Foto liefert Plastik, keine Millionen
+
+Erst das Geldversprechen, dann die Datenforderung, auf Rückfragen schließlich Weihnachtsdruck und ein Kartenfoto: Bei den Millionen bleibt alles vage, nur Hugos Angaben sollen möglichst vollständig sein. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt.

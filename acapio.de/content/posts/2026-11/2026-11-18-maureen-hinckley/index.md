@@ -420,4 +420,34 @@ Hugo kündigt einen weiteren Bankbesuch für Montag an und fragt nach einer deut
 > Viele Grüße  
 > Hugo
 
-Ob die angeblich weltweit bestens vernetzte Spendenbank auch eine deutsche Bankverbindung aus dem Hut zaubert, schauen wir mal! Im besten Fall haben die Scammer etwas mehr Arbeit mit dem Besorgen einer neuen Bankverbindung.
+Die nächste Antwort bringt tatsächlich deutsche Zahlungsdaten: Die angeblich weltweit bestens vernetzte Spendenbank hat noch etwas im Hut.
+
+## Jetzt eine Kreissparkasse – Vorkasse mit Heimatgefühl 🏦
+
+Auf Hugos Wunsch nach einer deutschen Bankverbindung liefert „Maureen“ neue Zahlungsdaten. Als angeblicher Zahlungsempfänger taucht nun **Siegfried** auf. Was dieser mit der amerikanischen Lottogewinnerin oder ihrer angeblichen Stiftung zu tun haben soll, erklärt die Nachricht nicht. Die Zahlungsdaten haben wir im Zitat gekürzt, die Kontonummer und die Nachnamen von Hugo und Siegfried entfernt:
+
+> Hallo Hugo [Nachname entfernt],
+>
+> hier sind die Zahlungsdaten für die Anzahlung in Höhe von 1.457 Euro:
+>
+> Siegfried  
+> IBAN: DE77 […]  
+> Konto: [entfernt]  
+> BIC: GOPS […]  
+> Bankleitzahl: 6105 […]
+>
+> Ich freue mich auf den Zahlungsbeleg – idealerweise schon morgen. Vielen Dank!
+
+**Die angegebene Bankleitzahl gehört zu einer deutschen Kreissparkasse.** Allerdings weicht der mitgeschickte BIC – die internationale Bankkennung – von der offiziellen Angabe des Instituts ab.
+
+Nach dem italienischen Postkonto soll es nun offenbar eine Kreissparkasse richten. Die Weltreise der Wohltätigkeit wird regionaler, die Vorkasse bleibt. Selbst die gesamten **1.457 Euro** heißen plötzlich „Anzahlung“ – da ist die Buchhaltung offenbar genauso flexibel wie die Wahl des Empfängers. Den Beleg hätte man natürlich wieder gern bis morgen.
+
+Wer hinter dem verwendeten Namen Siegfried steckt und wer ein mögliches Konto kontrolliert, bleibt offen. Denkbar wäre auch ein Finanzagent, also jemand, der Geld für andere entgegennimmt und weiterleitet, möglicherweise selbst unter falschen Vorwänden angeworben. **Eine deutsche Bankverbindung macht das Spendenversprechen jedenfalls nicht seriöser.**
+
+### Hugo fragt: Wer ist Siegfried?
+
+Hugo kündigt den nächsten Bankbesuch an und stellt genau die Frage, die in der Zahlungsaufforderung unbeantwortet bleibt:
+
+> Danke, ich gehe damit gleich morgen zur Bank. Wer ist Siegfried?
+
+Eine Antwort darauf steht noch aus, aber wir gehen mal davon aus, dass wir keine Info bekommen wer Siegfried ist. Spannend ist, wie leicht die jedenfalls eine neue Bankverbindung herzaubern.
