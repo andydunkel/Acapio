@@ -450,4 +450,12 @@ Hugo kündigt den nächsten Bankbesuch an und stellt genau die Frage, die in der
 
 > Danke, ich gehe damit gleich morgen zur Bank. Wer ist Siegfried?
 
-Eine Antwort darauf steht noch aus, aber wir gehen mal davon aus, dass wir keine Info bekommen wer Siegfried ist. Spannend ist, wie leicht die jedenfalls eine neue Bankverbindung herzaubern.
+### Siegfried wird befördert – zum einzigen zuständigen Mitarbeiter
+
+Die Antwort kommt prompt. „Maureen“ erklärt Siegfried kurzerhand zum unverzichtbaren Mitarbeiter. Seinen Nachnamen haben wir wie bei den Zahlungsdaten entfernt:
+
+> Guten Tag. Ich möchte Sie darüber informieren, dass Herr Siegfried [Nachname entfernt] der einzige zuständige Mitarbeiter ist, der Ihre Zahlung entgegennehmen und bestätigen kann, damit wir Ihre Überweisung umgehend abschließen können.
+
+Eben noch ein Name in den Zahlungsdaten, jetzt die Schlüsselfigur der gesamten Auszahlung: steile Karriere in nur einer E-Mail. **Bei wem Siegfried überhaupt angestellt sein soll, erklärt „Maureen“ nicht.** Die behauptete Zuständigkeit liefert auch keinen Beleg dafür, dass der genannte Kontoinhaber tatsächlich für eine Bank oder Stiftung arbeitet.
+
+Die Botschaft ist dafür eindeutig: Hugo soll an genau diesen Empfänger zahlen, damit angeblich die große Spende freigegeben wird. Neue Bankverbindung, neue Personalgeschichte, alte Vorkasse. **Wer erst Geld schicken soll, um ein Geldgeschenk zu erhalten, sollte nicht überweisen.**
