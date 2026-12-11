@@ -120,6 +120,27 @@ Hugo hakt beim Namenswechsel und beim Zustand der Karte nach. Seine eigentliche 
 > Viele Grüße\
 > Hugo
 
+## Jetzt zahlt angeblich die UN – Deutsch bleibt ausverkauft 🎄
+
+Gabriel erklärt nun, woher die Millionen angeblich kommen:
+
+> Good evening Mr. Hugo, I want to know let you know that your mail is received. Concern the fund it was a compensation from United Nations.  
+> The ATM Visa Card is real and nobody will harass you for it. The Card has been approved by the government and signed by the authority.  
+> Get the Card claim before the Christmas holiday.  
+> You asked why I respond instead of Mr. Williams, I'm his assistant. So send your delivery address as soon as possible.  
+> Thanks  
+> Mr. Gabriel
+
+Erst ein Dankeschön für ein Millionengeschäft, jetzt eine **Entschädigung der Vereinten Nationen**. Wofür? Unklar. Welche Regierung und welche Behörde die Karte genehmigt haben sollen? Ebenfalls unklar. Dafür hat der Assistent Williams nun selbst einen Assistenten. Die Personalabteilung wächst schneller als die Beweislage.
+
+**Hugo schreibt inzwischen auf Deutsch und bittet um eine deutsche Erklärung – Gabriel antwortet weiter auf Englisch.** Einzelne Fragen greift er auf, die Sprachbitte ignoriert er. Verlässlich bleibt nur der Ablauf: beruhigen, mit Weihnachten drängeln, Lieferadresse verlangen.
+
+## Hugo fragt: Millionen per Briefpost?
+
+Hugo bleibt beim Deutschen und fragt nach der Zustellung:
+
+> ok und wie bekomme ich die karte? per post?
+
 ## Was tun? Die Adresse bleibt zu Hause
 
 Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).

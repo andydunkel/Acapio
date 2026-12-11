@@ -459,3 +459,33 @@ Die Antwort kommt prompt. „Maureen“ erklärt Siegfried kurzerhand zum unverz
 Eben noch ein Name in den Zahlungsdaten, jetzt die Schlüsselfigur der gesamten Auszahlung: steile Karriere in nur einer E-Mail. **Bei wem Siegfried überhaupt angestellt sein soll, erklärt „Maureen“ nicht.** Die behauptete Zuständigkeit liefert auch keinen Beleg dafür, dass der genannte Kontoinhaber tatsächlich für eine Bank oder Stiftung arbeitet.
 
 Die Botschaft ist dafür eindeutig: Hugo soll an genau diesen Empfänger zahlen, damit angeblich die große Spende freigegeben wird. Neue Bankverbindung, neue Personalgeschichte, alte Vorkasse. **Wer erst Geld schicken soll, um ein Geldgeschenk zu erhalten, sollte nicht überweisen.**
+
+## Noch eine Erinnerung – die Wohltätigkeit wartet auf den Kontoauszug 💸
+
+„Maureen“ legt nach und erinnert an die für morgen angekündigte Zahlung:
+
+> Bitte geben Sie uns Bescheid, sobald die Zahlung morgen erfolgt ist. Danke.
+
+Dazu kommen zwei weitere E-Mails mit der Bankverbindung. An Zahlungsdaten mangelt es also nicht. Nur die Erklärung, warum eine angebliche Spende über 550.000 Dollar erst nach einer Überweisung an einen fremden Empfänger möglich sein soll, bleibt weiterhin im Entwurfsordner liegen.
+
+### Hugo zieht die Samthandschuhe aus 🚨
+
+Jetzt verschärft Hugo den Ton und baut seine gespielte Bankgeschichte aus: **Bankalarm, Verhör und die angebliche Fahndung sind erfunden, keine tatsächlichen Ermittlungsergebnisse. Es wurde weiterhin kein Geld überwiesen.** Den Nachnamen des genannten Zahlungsempfängers haben wir wie zuvor aus dem Zitat entfernt.
+
+> **Betreff: Was ist mit diesem Herrn [Nachname entfernt] los?**
+>
+> Hallo Frau Hinckley,
+>
+> wir waren gestern bei der Bank, um die 1.457 Euro zu überweisen. Dabei hat die Überweisung einen Alarm ausgelöst. Die Bank hat die Zahlung gestoppt und die Polizei verständigt.
+>
+> Dann mussten wir dort tatsächlich auf die Polizei warten und wurden anschließend verhört. Laut den Beamten wird dieser Herr [Nachname entfernt] wegen Betrugs gesucht. Genau der Mann, den Sie mir als einzigen zuständigen Mitarbeiter vorgestellt haben!
+>
+> Können Sie mir bitte erklären, was hier los ist? Ich gehe zur Bank, weil Sie mir eine Spende versprechen, und muss mich plötzlich vor Polizisten dafür rechtfertigen, wem ich Geld schicken will. So hatte ich mir Ihre Wohltätigkeit nun wirklich nicht vorgestellt.
+>
+> Wer ist dieser Herr [Nachname entfernt] tatsächlich? Für wen arbeitet er? Und warum schicken Sie mir seine Bankverbindung gleich mehrfach, wenn die Polizei nach ihm sucht?
+>
+> Ich erwarte jetzt eine klare Erklärung. Mit „Vertrauen Sie mir“ und „Gott segne Sie“ ist es nach diesem Theater nicht mehr getan.
+>
+> Hugo
+
+Ausgerechnet Hugo, den die Gegenseite zuvor selbst als Betrüger beschimpft hatte, verlangt nun Rechenschaft. Ob die angebliche Stiftung darauf mehr zu bieten hat als die nächste Zahlungsaufforderung, wird sich zeigen.
