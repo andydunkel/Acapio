@@ -141,6 +141,22 @@ Hugo bleibt beim Deutschen und fragt nach der Zustellung:
 
 > ok und wie bekomme ich die karte? per post?
 
+## Die Millionen warten auf eine Hausnummer 📬
+
+Auf Hugos Frage nach dem Versand antwortet der angebliche Sekretär am 11. Dezember:
+
+> Tou send your home address where the card will be delivered. Then you send all the receiver's full details to avoid mistake or wrong delivery.
+>
+> Thanks
+>
+> Mr. Gabriel
+>
+> Secretary
+
+Gabriel will also die Wohnanschrift und vollständige Empfängerangaben, angeblich um eine falsche Zustellung zu vermeiden. Welcher Versanddienst die Millionenkarte bringen soll, verrät er weiterhin nicht. Hauptsache, die Hausnummer stimmt – bei den 5,75 Millionen darf es dagegen ruhig etwas ungenauer bleiben.
+
+**Hugo hat daraufhin frei erfundene Empfängerdaten geschickt.** Jetzt schauen wir, was als Nächstes kommt: endlich eine konkrete Versandauskunft oder doch erst eine Rechnung für die Reise des abgeranzten Plastiks. **Eine Zahlung wurde bislang nicht verlangt.**
+
 ## Was tun? Die Adresse bleibt zu Hause
 
 Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).
