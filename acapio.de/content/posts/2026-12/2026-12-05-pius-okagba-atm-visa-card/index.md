@@ -141,6 +141,22 @@ Hugo bleibt beim Deutschen und fragt nach der Zustellung:
 
 > ok und wie bekomme ich die karte? per post?
 
+## Die Millionen warten auf eine Hausnummer 📬
+
+Auf Hugos Frage nach dem Versand antwortet der angebliche Sekretär am 11. Dezember:
+
+> Tou send your home address where the card will be delivered. Then you send all the receiver's full details to avoid mistake or wrong delivery.
+>
+> Thanks
+>
+> Mr. Gabriel
+>
+> Secretary
+
+Gabriel will also die Wohnanschrift und vollständige Empfängerangaben, angeblich um eine falsche Zustellung zu vermeiden. Welcher Versanddienst die Millionenkarte bringen soll, verrät er weiterhin nicht. Hauptsache, die Hausnummer stimmt – bei den 5,75 Millionen darf es dagegen ruhig etwas ungenauer bleiben.
+
+**Hugo hat daraufhin frei erfundene Empfängerdaten geschickt.** Eine Zahlung wird in dieser Nachricht noch nicht verlangt. Die Rechnung folgt erst im nächsten Schritt.
+
 ## Jetzt kommt die Rechnung: 350 Euro fürs Herumliegen 💸
 
 Da ist sie endlich, die Rechnung zum Millionengeschenk: **350 Euro „Security Keeping Fee“ für die angeblich sichere Aufbewahrung der Karte.** Das abgeranzte Plastik liegt offenbar im Luxustresor. Gabriel unterschreibt inzwischen als Sekretär des **„UN Zonal office“ in Indonesien**. Die Vereinten Nationen betreiben in dieser Geschichte jetzt auch ein Kartenlager:
@@ -170,7 +186,7 @@ Da ist sie endlich, die Rechnung zum Millionengeschenk: **350 Euro „Security K
 
 **Erst 350 Euro zahlen, dann sollen die Millionen kommen.** Bitcoin geht, Western Union oder MoneyGram auch. Als Geldtransfer-Empfänger wird **Nuri Depiyanti in Tangerang, Indonesien** genannt; anschließend will Gabriel die Transfernummer „MTCN“ und den Absendernamen. Für Rückfragen fehlt die Zeit, bei der Zahlungsannahme ist man erfreulich flexibel.
 
-Die gebührenhungrige „Authority“ bleibt namenlos, die UN dienen als Autoritätskulisse. Dafür ist Hugos Lieferadresse plötzlich „bestätigt“. Er hatte bloß gefragt, ob die Karte per Post kommt. Adresse durch Gedankenlesen, Rechnung per Mail. Läuft.
+Die gebührenhungrige „Authority“ bleibt namenlos, die UN dienen als Autoritätskulisse. Die erfundenen Empfängerdaten reichen Gabriel bereits für eine „bestätigte“ Lieferadresse. Bei der Prüfung ist man großzügig, bei der Aufbewahrung leider nicht.
 
 Auf der [Bitcoin-Adresse im Blockchain-Explorer](https://www.blockchain.com/explorer/addresses/btc/3CnUfzB83dNJKx5dqi7GKtj9idmPbmrXEW) waren bei unserer redaktionellen Prüfung **noch keine Transaktionen sichtbar** (Stand: 16. Dezember 2026). Immerhin: Auf der Blockchain herrscht weniger Betrieb als in Gabriels ständig wachsender Personalabteilung.
 

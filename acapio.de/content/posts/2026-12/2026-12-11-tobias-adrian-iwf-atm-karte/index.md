@@ -15,12 +15,12 @@ categories:
   - "Scam"
 thumbnail: "hugo_dackel.webp"
 url: "posts/2026-12-11-tobias-adrian-iwf-atm-karte"
-summary: "Ein angeblicher Tobias Adrian vom IWF verspricht Hugo eine Debitkarte mit ausstehenden Zahlungen. Für die Zustellung soll Hugo 37 oder 50 US-Dollar vorstrecken – an einen angeblichen Logistikdienst mit E-Mail- und WhatsApp-Kontakt."
+summary: "Ein angeblicher Tobias Adrian vom IWF verspricht Hugo eine Debitkarte mit ausstehenden Zahlungen. Der angebliche Logistikdienst fordert 37 Dollar Porto – per Western Union, Apple-Geschenkkarte oder Bitcoin. Später ist von 900.000 Dollar die Rede, doch Herkunft und ausstellende Bank bleiben offen."
 ---
 
 Der Internationale Währungsfonds hat angeblich eine **Geldkarte für Hugo** vorbereitet. PIN geprüft, Unterlagen versiegelt, alles versichert – nur beim Porto muss die Weltfinanzordnung leider passen. **37 Dollar für drei Tage Lieferzeit, 50 für zwei.** Vorschussbetrug gibt es offenbar auch als Sparangebot. 💳
 
-Ein angeblicher **Tobias Adrian vom IWF** verkündet den Geldsegen. Die Höhe des Guthabens bleibt sein Geheimnis. Hauptsache, Hugo bezahlt erst einmal den Versand.
+Ein angeblicher **Tobias Adrian vom IWF** verkündet den Geldsegen. Die Höhe des Guthabens bleibt zunächst sein Geheimnis. Hauptsache, Hugo bezahlt erst einmal den Versand.
 
 ## 📬 Der IWF meldet sich. Natürlich über Gmail.
 
@@ -101,6 +101,74 @@ Hugos Nachricht an die angebliche Logistikdirektorin **Christine Cobuzzi** unter
 > Beste Grüße  
 > Hugo
 
+## 💸 Banküberweisung zu langsam? Dann eben Apple-Guthaben.
+
+Die neue Antwort im bisherigen Austausch ist mit **„Mrs. Christine Cobuzzi“** unterschrieben. Auf Hugos Fragen nach Guthaben, Herkunft des Geldes und benutzbarer Bank geht sie nicht ein. Dafür steht jetzt fest, wie die **37 Dollar angebliches Porto** bezahlt werden sollen: per **Western Union**, **Apple-Geschenkkarte** oder **Bitcoin**. Die Weltfinanzordnung scheitert an einer Banküberweisung, nimmt aber gern einen Gutschein. Klaro.
+
+{{< accordion title="Vollständige Antwort mit der Zahlungsforderung anzeigen" >}}
+> Dear Hugo,
+>
+> Be informed that we are not using Bank to Bank transfer because of the delay in that service, so try and follow our instructions.
+>
+> What we are required is to post the parcel to your address but first you will pay our postal charges $37.
+>
+> Go to Western Union store around you to pay the needful charge to enable us process your parcel delivery without wasting much time.
+>
+> (PAYMENT INFORMATION (OF WESTERN UNION MONEY TRANSFER)
+>
+> Receivers Name: Christine Cobuzzi\
+> Address : 140 East Union Avenue East Rutherford, NJ 07073,USA\
+> AMOUNT: $37\
+> QUESTION:  To\
+> ANSWER:   APC.\
+> PAYMENT DETAILS TO SEND TO US\
+> Money transfer control number (MTCN)\
+> Sender's Name:
+>
+> OR You can BUY APPLE Gift Card $37\
+> OR Through BITCOIN address.....\
+> bc1q6xe5xnrr4kak0s96747f7g0ledwufsafhl79yy
+>
+> I hope my explanation will merit your understanding.
+>
+> Best regards,\
+> Mrs. Christine Cobuzzi
+{{< /accordion >}}
+
+
+### Drei Zahlwege, keine Antwort
+
+**Die Banküberweisung wird wegen angeblicher Verzögerungen aussortiert.** Hugo soll stattdessen eine Western-Union-Filiale aufsuchen und anschließend seinen Absendernamen sowie die MTCN übermitteln. Das ist die Kontrollnummer des Geldtransfers. Aus der angeblichen Versandgebühr wird damit eine Geldsendung an eine namentlich genannte Empfängerin. [Western Union warnt selbst davor](https://www.westernunion.com/de/de/fraudawareness/fraud-home.html), Versandkosten auf diesem Weg zu bezahlen oder Geld für Waren und Dienstleistungen an Privatpersonen zu senden.
+
+**Die Apple-Geschenkkarte macht den Vorwand besonders anschaulich.** Ein Paketdienst, der sein Porto auch als Apple-Guthaben nimmt – vermutlich wird der Lieferwagen im App Store betankt. Tatsächlich erklärt [Apple ausdrücklich](https://support.apple.com/de-de/120933), dass Apple Gift Cards nur für Produkte und Dienste von Apple bestimmt sind. Mit Paketporto hat das nichts zu tun.
+
+**Bitcoin ist die dritte Ausweichroute.** Die Mail nennt dafür eine konkrete Empfangsadresse. Bei der Frage, wie Hugo bezahlen soll, herrscht also bemerkenswerte Flexibilität. Bei der Frage, wofür er überhaupt Geld bekommt, bleibt der Kundenservice konsequent wortkarg.
+
+### 🔎 Die Bitcoin-Adresse im Explorer
+
+Die in der Mail genannte Adresse lautet `bc1q6xe5xnrr4kak0s96747f7g0ledwufsafhl79yy`. Ihre öffentlich verzeichneten Transaktionen lassen sich im [Bitcoin-Explorer von Blockchain.com ansehen](https://www.blockchain.com/explorer/addresses/btc/bc1q6xe5xnrr4kak0s96747f7g0ledwufsafhl79yy).
+
+![Screenshot des Blockchain.com-Explorers zur in der Zahlungsforderung genannten Bitcoin-Adresse mit Saldo, Zusammenfassung und Transaktionsliste](/posts/2026-12-11-tobias-adrian-iwf-atm-karte/bitcoin.webp)
+
+Die Adresse ist keine frische Portokasse: Seit Oktober 2021 verzeichnet sie **177 Eingänge mit insgesamt rund 0,59 BTC** (Stand: 15. Dezember 2026). Mehr als die Hälfte der Zahlungen liegt nach den historischen Euro-Werten im Transaktionsexport unter 100 Euro. Anschließend wird die Adresse fast immer vollständig geleert, überwiegend zugunsten derselben Zieladresse. Das Porto bleibt offenbar nicht lange liegen.
+
+Die kleineren Beträge wären mit angeblichen Versand- oder Bearbeitungsgebühren vereinbar. Nachweisen lässt sich dies aber nicht, zeigt aber, dass die Bitcoin-Adresse in Benutzung ist.
+
+## 📸 Erst einmal die Karte zeigen, bitte
+
+Die Zahlwege sind geklärt, die Karte bleibt ein Phantom. Hugo fragt deshalb noch einmal nach und möchte ein Foto sehen:
+
+> Guten Tag Frau Cobuzzi,
+>
+> können Sie mir bitte ein Foto von der Karte schicken? Ich würde gerne sehen, was ich da bekommen soll.
+>
+> Was ist das überhaupt für eine Karte und von welcher Bank ist die? Und wie viel Geld ist da drauf? Das hatte ich schon gefragt, aber darauf haben Sie noch nicht geantwortet.
+>
+> Die 37 Dollar Versand habe ich verstanden. Aber bevor ich dafür losfahre, möchte ich schon wissen, ob das Guthaben für den BMW und die Zähne vom Dackel reicht.
+>
+> Beste Grüße\
+> Hugo
+
 ## 💳 900.000 Dollar, aber keine Antworten
 
 Die angebliche Logistikdirektorin antwortet knapp:
@@ -126,3 +194,13 @@ Offenbar sollen **900.000 US-Dollar** auf der bereits verpackten Karte liegen. W
 > Beste Grüße
 >
 > Hugo
+
+## 🛡️ Was tun? Das Porto bleibt bei euch.
+
+**Kein Geld senden, keine Gutscheincodes weitergeben und keine persönlichen Daten oder Ausweiskopien nachreichen.** Die Kombination aus unverlangtem Geldversprechen und einer vorab verlangten Gebühr ist hier das entscheidende Warnzeichen. Ob die Gebühr per Geldtransfer, Gutschein oder Bitcoin verlangt wird, ändert daran nichts.
+
+Wer bereits bezahlt hat, sollte Nachrichten und Zahlungsbelege sichern und Anzeige erstatten. Bei einem noch nicht ausgezahlten Geldtransfer empfiehlt [Western Union, sich möglichst schnell an den Anbieter zu wenden](https://www.westernunion.com/de/de/self-service/app/report-fraud). Wurden Apple-Gutscheincodes weitergegeben, sollte man [umgehend den Apple Support kontaktieren](https://support.apple.com/de-de/120933).
+
+## Fazit: 900.000 Dollar versprochen, 37 Dollar verlangt
+
+Inzwischen sollen 900.000 Dollar auf der Karte liegen. Woher sie stammen und welche Bank dahintersteckt, bleibt offen. Dafür kennt Hugo drei Wege, seine eigenen 37 Dollar loszuwerden. Die Reihenfolge verrät die Masche: **Erst soll Hugo zahlen, dann soll irgendwann der Geldsegen kommen.** Das sicherste Sparangebot bleibt deshalb: die Versandgebühr behalten. Der Dackel hat mehr davon. 🐶

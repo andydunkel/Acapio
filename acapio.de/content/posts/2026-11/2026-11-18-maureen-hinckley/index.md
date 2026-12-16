@@ -489,3 +489,15 @@ Jetzt verschärft Hugo den Ton und baut seine gespielte Bankgeschichte aus: **Ba
 > Hugo
 
 Ausgerechnet Hugo, den die Gegenseite zuvor selbst als Betrüger beschimpft hatte, verlangt nun Rechenschaft. Ob die angebliche Stiftung darauf mehr zu bieten hat als die nächste Zahlungsaufforderung, wird sich zeigen.
+
+## Fazit: Die Nächstenliebe scheitert an der Rückfrage 📻
+
+550.000 Dollar verschenken? Selbstverständlich! Rosen, Herzchen und Gottes Segen? Alles inklusive! Ein paar Fragen zum Zahlungsempfänger beantworten? Da stößt die internationale Wohltätigkeit dann leider an ihre Kapazitätsgrenzen. Seit Hugos letzter Nachricht herrscht Funkstille. Auch unsere Nachfrage bleibt unbeantwortet. Offenbar funktioniert die Verbindung nach oben zuverlässiger als die zum eigenen Postfach.
+
+Ob Hugos erfundene Bank-und-Polizei-Geschichte zu viel des Guten war, wissen wir nicht. Vorher lief der Kundenservice jedenfalls tadellos: neue Zahlungsdaten, freundliche Erinnerungen und zwischendurch die Beschimpfung als Betrüger. **Nur die versprochene Spende hatte ständig technische Schwierigkeiten. Die Vorkasse dagegen war jederzeit empfangsbereit.**
+
+Unterm Strich bleibt ein klassischer Vorschussbetrug: Eine große Geldsumme dient als Köder, dafür sollen erst Gebühren fließen. Dazu wollte die angebliche „Maureen“ persönliche Daten und einen Ausweis-Scan. Als Hugo Erklärungen statt eines Zahlungsbelegs lieferte, ging der Stiftung offenbar das Briefpapier aus.
+
+**Hugo hat keinen Cent überwiesen und keinen Ausweis geschickt.** Die Hebebühne muss warten, aber immerhin wurden aus seinen 1.457 Euro keine Spenden an die Abteilung „Vertrauen Sie mir“.
+
+Die wichtigste Schutzmaßnahme: **Keine Vorkasse für versprochene Geldgeschenke und keine Ausweiskopien an unbekannte Absender.** Gottes Segen ersetzt keine Erklärung zum Zahlungsempfänger. 🌹

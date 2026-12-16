@@ -172,3 +172,13 @@ Gut, dann übersetzen wir eben. Für Hugos Antwort machen wir aus den Millionen 
 >
 > Viele Grüße\
 > Hugo
+
+## Fazit: Bei Hühnern hört die Millionenfreundschaft auf 🐔
+
+Seit Hugos Fragen zum mongolischen Hühnerhandel herrscht Funkstille. Eben sollten wir noch 10,5 Millionen Dollar gemeinsam außer Landes schaffen, jetzt reicht es nicht einmal mehr für eine Auskunft zur Geflügellogistik. So belastbar war die internationale Vertrauenspartnerschaft per Hotmail.
+
+Vermutlich wurde Hugo schlicht als Zeitverschwendung aussortiert. Wer nach einem Hahn fragt, statt Bankdaten zu liefern, passt schlecht ins Beuteschema. Beim klassischen Vorschussbetrug sollen schließlich irgendwann **unsere echten Euros zu den erfundenen Millionen wandern** – etwa für angebliche Freigabegebühren. Bis zu einer solchen Geldforderung kam dieser Austausch allerdings nicht.
+
+Die schönste Pointe liefert der angebliche Beamte selbst: Erst gesteht er eine manipulierte Regierungsrechnung, dann erklärt er alles für „100 Prozent“ legal. Einmal „Zertifikat“ sagen, schon duftet die Korruption nach frischer Bettwäsche.
+
+**Keine Daten herausgeben, nichts bezahlen, Kontakt abbrechen.** Die Millionen sind eine Behauptung. Das eigene Geld ist echt. Die Hühner können bleiben.
