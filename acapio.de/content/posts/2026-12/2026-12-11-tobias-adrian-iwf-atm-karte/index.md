@@ -100,3 +100,29 @@ Hugos Nachricht an die angebliche Logistikdirektorin **Christine Cobuzzi** unter
 >
 > Beste Grüße  
 > Hugo
+
+## 💳 900.000 Dollar, aber keine Antworten
+
+Die angebliche Logistikdirektorin antwortet knapp:
+
+> Dear Hugo,
+>
+> Your message is noted.
+> The card is parceled and according to the document attached the amount involved is (900.000.00 USD).
+> The document also stated that it's an ATM master card.
+
+Offenbar sollen **900.000 US-Dollar** auf der bereits verpackten Karte liegen. Woher das Geld stammt und welche Bank die Karte ausgestellt hat? Weiterhin Schweigen. Dafür wird ein angeblich beigefügtes Dokument erwähnt. Das möchte Hugo nun sehen. Die internationale Finanzwelt wird eine Rückfrage vor der Portoüberweisung verkraften. 📄
+
+### Hugos Antwortentwurf
+
+> Guten Tag Frau Cobuzzi,
+>
+> meinen Sie wirklich 900.000 Dollar? Da könnte der Dackel ja neue Zähne aus Gold bekommen.
+>
+> Bitte schicken Sie mir das erwähnte Dokument noch einmal. Von wem stammt das Geld, und welche Bank hat die Karte ausgestellt? Das hatten Sie leider nicht beantwortet.
+>
+> Bitte auf Deutsch, mein Englisch reicht für solche Summen nicht.
+>
+> Beste Grüße
+>
+> Hugo

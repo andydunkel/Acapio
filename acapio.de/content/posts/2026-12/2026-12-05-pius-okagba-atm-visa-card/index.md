@@ -14,12 +14,12 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Auf Hugos Fragen folgen weitere Datenforderungen, Weihnachtszeitdruck und das Foto einer abgenutzten Karte als vermeintlicher Beweis."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Nach Datenforderungen, Weihnachtsdruck und einem Kartenfoto folgt die Rechnung: 350 Euro angebliche Aufbewahrungsgebühr, zahlbar per Bitcoin oder Geldtransfer."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
 
-Der soll zunächst Hugos vollständigen Namen, Telefonnummer und Postanschrift bekommen. Hugo hat bereits eine Antwort geschrieben: Bevor er seine Adresse herausgibt, möchte er wissen, warum ihn der Geldsegen nicht ins Gefängnis bringt.
+Der soll zunächst Hugos vollständigen Namen, Telefonnummer und Postanschrift bekommen. Hugo möchte vorher wissen, warum ihn der Geldsegen nicht ins Gefängnis bringt. Statt einer nachvollziehbaren Erklärung folgen Weihnachtsdruck, ein Kartenfoto und schließlich die eigentliche Pointe: **350 Euro vorab, damit die angeblichen Millionen auf Reisen gehen.**
 
 ![Symbolbild: Ein Fuchs bedient einen Geldautomaten, aus dem Geldscheine kommen.](/atm.webp)
 
@@ -52,9 +52,9 @@ Das sind die im Kontakt verwendeten Namen und Adressen; wer tatsächlich dahinte
 
 Die Mail tut so, als gäbe es bereits eine gemeinsame Vorgeschichte. Welches Geschäft? Welche Mithilfe? Warum scheiterte die frühere Überweisung? Dazu gibt es nur „one reason or the other“ – sinngemäß: irgendein Grund halt. Für 5,75 Millionen Dollar erstaunlich schlanke Buchhaltung.
 
-Statt überprüfbarer Angaben folgen Komplimente über Hugos Ehrlichkeit und Bescheidenheit. Dann wechselt der Kontakt zum angeblichen Assistenten, der mit einer nicht benannten Versandfirma verhandeln soll. **Konkret verlangt werden bislang Name, Telefonnummer und Postanschrift. Eine Zahlung wird noch nicht gefordert.**
+Statt überprüfbarer Angaben folgen Komplimente über Hugos Ehrlichkeit und Bescheidenheit. Dann wechselt der Kontakt zum angeblichen Assistenten, der mit einer nicht benannten Versandfirma verhandeln soll. **Konkret verlangt werden zunächst Name, Telefonnummer und Postanschrift. Eine Zahlung wird zu diesem Zeitpunkt noch nicht gefordert.**
 
-Das passt als Einstieg zu einem möglichen **Vorschussbetrug**: Eine große Summe wird versprochen, später sollen vor der Auszahlung angebliche Kosten bezahlt werden. Die [Polizeiliche Kriminalprävention beschreibt dieses Muster bei falschen Geldversprechen](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/), etwa mit vorgeschobenen Transport- oder Versicherungsgebühren. Ob hier eine solche Forderung folgt, bleibt offen. Der angekündigte Versand böte dafür jedenfalls einen passenden Vorwand.
+Das passt als Einstieg zu einem **Vorschussbetrug**: Eine große Summe wird versprochen, später sollen vor der Auszahlung angebliche Kosten bezahlt werden. Die [Polizeiliche Kriminalprävention beschreibt dieses Muster bei falschen Geldversprechen](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/), etwa mit vorgeschobenen Gebühren. Den passenden Vorwand liefert hier später die angebliche Aufbewahrung der Karte.
 
 ## Hugo fragt: Millionen ja, aber bitte ohne Gefängnis 🔒
 
@@ -141,10 +141,62 @@ Hugo bleibt beim Deutschen und fragt nach der Zustellung:
 
 > ok und wie bekomme ich die karte? per post?
 
-## Was tun? Die Adresse bleibt zu Hause
+## Jetzt kommt die Rechnung: 350 Euro fürs Herumliegen 💸
+
+Da ist sie endlich, die Rechnung zum Millionengeschenk: **350 Euro „Security Keeping Fee“ für die angeblich sichere Aufbewahrung der Karte.** Das abgeranzte Plastik liegt offenbar im Luxustresor. Gabriel unterschreibt inzwischen als Sekretär des **„UN Zonal office“ in Indonesien**. Die Vereinten Nationen betreiben in dieser Geschichte jetzt auch ein Kartenlager:
+
+{{< accordion title="Vollständige Nachricht anzeigen" >}}
+> Your ATM Visa Card is already set for delivery and we're waiting for you. Now your delivery address is confirmed and your ATM VISA Card parcel will be among the dispatch packages this week. You have to arrange the Security Keeping Fee €350.00 Euro as demanded by the Authority. Send it via Bitcoin account below. Deposit here.
+>
+> 3CnUfzB83dNJKx5dqi7GKtj9idmPbmrXEW
+>
+> You can also use Western Union or MoneyGram transfer to deposit the fee. The Western Union or MoneyGram receivers information below:
+>
+> FRIST NAME: NURI\
+> LAST NAME: DEPIYANTI\
+> CITY: TANGERANG\
+> COUNTRY: INDONESIA\
+> AMT: €350.00 Euro\
+> M.T.C.N,....................\
+> SENDER'S NAME:__________    __________
+>
+> I will be waiting to hear from you this week so that your parcel will get to your address.\
+> Thanks and my regards\
+> Mr. Gabriel\
+> Secretary\
+> UN Zonal office\
+> Indonesia
+{{< /accordion >}}
+
+**Erst 350 Euro zahlen, dann sollen die Millionen kommen.** Bitcoin geht, Western Union oder MoneyGram auch. Als Geldtransfer-Empfänger wird **Nuri Depiyanti in Tangerang, Indonesien** genannt; anschließend will Gabriel die Transfernummer „MTCN“ und den Absendernamen. Für Rückfragen fehlt die Zeit, bei der Zahlungsannahme ist man erfreulich flexibel.
+
+Die gebührenhungrige „Authority“ bleibt namenlos, die UN dienen als Autoritätskulisse. Dafür ist Hugos Lieferadresse plötzlich „bestätigt“. Er hatte bloß gefragt, ob die Karte per Post kommt. Adresse durch Gedankenlesen, Rechnung per Mail. Läuft.
+
+Auf der [Bitcoin-Adresse im Blockchain-Explorer](https://www.blockchain.com/explorer/addresses/btc/3CnUfzB83dNJKx5dqi7GKtj9idmPbmrXEW) waren bei unserer redaktionellen Prüfung **noch keine Transaktionen sichtbar** (Stand: 16. Dezember 2026). Immerhin: Auf der Blockchain herrscht weniger Betrieb als in Gabriels ständig wachsender Personalabteilung.
+
+Das ist **Vorschussbetrug nach Lehrbuch: Fantasiemillionen gegen echtes Geld.** Zahlen soll Hugo noch diese Woche, damit das Paket mitkommt. Der Weihnachtsdruck hat jetzt ein Preisschild. 🎄
+
+## Hugos Antwort: Bitte kündigen Sie meinen Tresor
+
+Hugo hat weder einen Lagerplatz bestellt noch den Überblick über das Personal behalten. Seine Antwort:
+
+> Hallo Herr Gabriel,
+>
+> 350 Euro Aufbewahrung? Ich habe die Karte weder bestellt noch irgendwo eingelagert. Bitte beenden Sie die kostenpflichtige Lagerung sofort und legen Sie die Karte in eine normale Schublade.
+>
+> Und wer ist Nuri Depiyanti? Bisher waren Herr Reverend, Herr Williams und Sie zuständig. Jetzt kommt noch jemand dazu. Wie viele Leute passen denn auf diese eine Karte auf?
+>
+> Bitte auf Deutsch antworten, ich möchte wenigstens die Rechnung verstehen.
+>
+> Viele Grüße\
+> Hugo
+
+Vier Namen für eine abgeranzte Karte: Da wundert einen die Lagergebühr kaum noch, bei dem Personalaufwand. Hugo schlägt mit der Schublade immerhin eine Sparmaßnahme vor. Die Millionen können bleiben, der Luxustresor ist gekündigt. Hugo ist verwirrt und die Scammer hoffentlich auch, wenn sie die Antwort bekommen.
+
+## Was tun? Adresse und Geld bleiben zu Hause
 
 Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).
 
-## Fazit: Das Foto liefert Plastik, keine Millionen
+## Fazit: Millionen versprochen, 350 Euro verlangt
 
-Erst das Geldversprechen, dann die Datenforderung, auf Rückfragen schließlich Weihnachtsdruck und ein Kartenfoto: Bei den Millionen bleibt alles vage, nur Hugos Angaben sollen möglichst vollständig sein. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt.
+Erst das Geldversprechen, dann Datenforderungen, Weihnachtsdruck und ein Kartenfoto – schließlich sollen 350 Euro angebliche Aufbewahrungsgebühr fließen. So wird aus dem Millionengeschenk eine Rechnung an den Beschenkten. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Rechnung angeblich von der UN kommt.
