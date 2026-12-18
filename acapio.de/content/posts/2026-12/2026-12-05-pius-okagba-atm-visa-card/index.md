@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Nach Datenforderungen, Weihnachtsdruck und einem Kartenfoto folgt die Rechnung: 350 Euro angebliche Aufbewahrungsgebühr, zahlbar per Bitcoin oder Geldtransfer."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Nach Datenforderungen, Weihnachtsdruck und einem abgenutzten Kartenfoto sollen 350 Euro für Verwahrung und Versicherung fließen – per Western Union, MoneyGram oder Bitcoin."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
@@ -209,10 +209,42 @@ Hugo hat weder einen Lagerplatz bestellt noch den Überblick über das Personal 
 
 Vier Namen für eine abgeranzte Karte: Da wundert einen die Lagergebühr kaum noch, bei dem Personalaufwand. Hugo schlägt mit der Schublade immerhin eine Sparmaßnahme vor. Die Millionen können bleiben, der Luxustresor ist gekündigt. Hugo ist verwirrt und die Scammer hoffentlich auch, wenn sie die Antwort bekommen.
 
+## Jetzt auch noch versichert: gleicher Preis, neuer Vorwand 🧾
+
+Am **16. Dezember 2026** folgt diese Nachricht unter dem angezeigten Namen **„Gabriel Kamsi2911“**:
+
+> While, not every moment you made here is to be answered. The depositor was Rev. Pius Okagba from UN, the handler is Mr. Fred Williams and I'm the secretary.
+> The fee €350 Euro needed is not only for the security Keeping fee but also the Insurance coverage of the parcel. So do well to send the money via Western Union, MoneyGram or Bitcoin Wallet account I sent to you.
+> Thanks
+> Mr. Gabriel
+
+Jetzt sollen die **350 Euro für Verwahrung und Paketversicherung** sein, zahlbar weiterhin per **Western Union, MoneyGram oder Bitcoin**. Der Betrag bleibt gleich, die Begründung wächst. Für ein Millionengeschenk reicht es, für die eigenen Versandkosten offenbar nicht.
+
+Auch die Zuständigkeiten werden sortiert: Okagba sei der Hinterleger „from UN“, Fred Williams der Abwickler und Gabriel der Sekretär. Drei Zuständige, aber in dieser Nachricht weder ein benannter Versicherer noch ein Versicherungsnachweis. Der holprige erste Satz dürfte sinngemäß heißen, nicht jede Bemerkung Hugos müsse beantwortet werden. Rückfragen sind offenbar nicht im Servicepaket enthalten.
+
+## Hugo fragt: Versicherung für Plastik oder Millionen? 🧾
+
+Hugos nächste Antwort ist vorbereitet:
+
+> Hallo Herr Gabriel,
+>
+> ich habe Western Union noch nie benutzt. Ist das wie eine Banküberweisung, oder muss ich dafür zur Post?
+>
+> Bitte erklären Sie mir auf Deutsch, wie das funktioniert. Welchen vollständigen Empfängernamen und welches Land muss ich angeben? Geht das Geld an Sie, Herrn Williams oder die Versicherung?
+>
+> Bekomme ich auch eine Rechnung und einen Versicherungsnachweis? Ich möchte verstehen, was für die 350 Euro versichert ist: die Plastikkarte oder die 5,75 Millionen Dollar darauf?
+>
+> Viele Grüße\
+> Hugo
+
+Mal sehen, ob der Sekretär auch für Antworten zuständig ist – oder ausschließlich für Zahlungserinnerungen.
+
 ## Was tun? Adresse und Geld bleiben zu Hause
 
 Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).
 
-## Fazit: Millionen versprochen, 350 Euro verlangt
+Wer bereits bezahlt hat, sollte sofort den Zahlungsdienst kontaktieren, Nachrichten und Zahlungsbelege sichern und Anzeige bei der Polizei erstatten. [Western Union warnt selbst vor Transfers an unbekannte Personen und weist darauf hin, dass eine Rückerstattung möglicherweise nicht mehr möglich ist](https://www.westernunion.com/global/de/fraud-awareness/fraud-resources.html).
 
-Erst das Geldversprechen, dann Datenforderungen, Weihnachtsdruck und ein Kartenfoto – schließlich sollen 350 Euro angebliche Aufbewahrungsgebühr fließen. So wird aus dem Millionengeschenk eine Rechnung an den Beschenkten. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Rechnung angeblich von der UN kommt.
+## Fazit: Fantasiemillionen, echte Vorkasse
+
+Erst Millionenversprechen, Datenforderungen und Weihnachtsdruck, jetzt 350 Euro für die angeblich versicherte Karte: Beim Guthaben bleibt alles vage, beim Kassieren wird Gabriel konkret. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Rechnung angeblich von der UN kommt.
