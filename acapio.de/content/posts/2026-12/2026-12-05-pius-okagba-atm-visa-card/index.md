@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Nach Datenforderungen, Weihnachtsdruck und einem abgenutzten Kartenfoto sollen 350 Euro für Verwahrung und Versicherung fließen – per Western Union, MoneyGram oder Bitcoin."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Statt eines Versicherungsnachweises wird eine Empfangsbestätigung nach der Zahlung versprochen."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
@@ -224,7 +224,7 @@ Auch die Zuständigkeiten werden sortiert: Okagba sei der Hinterleger „from UN
 
 ## Hugo fragt: Versicherung für Plastik oder Millionen? 🧾
 
-Hugos nächste Antwort ist vorbereitet:
+Hugo fragt nach, wohin das Geld gehen und was dafür versichert sein soll:
 
 > Hallo Herr Gabriel,
 >
@@ -237,7 +237,49 @@ Hugos nächste Antwort ist vorbereitet:
 > Viele Grüße\
 > Hugo
 
-Mal sehen, ob der Sekretär auch für Antworten zuständig ist – oder ausschließlich für Zahlungserinnerungen.
+## Erst bezahlen, dann gibt’s einen Beleg – Millionär werden auf Vertrauensbasis 🧾
+
+Der angebliche Sekretär antwortet erneut auf Englisch. Die Namen der Versicherung und der Verwahrstelle liefert er weiterhin nicht, dafür wiederholt er die Zahlungsdaten:
+
+{{< accordion title="Vollständige Nachricht anzeigen" >}}
+> Good day and happy weekend. I received your mail and your questions. First the fee €350 Euro is going to the Insurance company and the Security keeping office. Then if the fee is confirmed they will provide with a proof that it has been received by them.
+>
+> After the fee is paid then your ATM Visa Card worth of $5.750 million dollar will be deliver direct to your doorstep. And you will start withdraw from it the same day without any delay. I will later send you the instructions on how much amount for the first withdrawal and second daily.
+>
+>  Lastly, Western Union can be in the bank, supermarket or mall. The receivers details and information has been sent to you but if you still need it again I will send it.
+> Thanks\
+> Sincerely\
+> Mr. Gabriel\
+> Secretary
+>
+> Western Union receivers information
+>
+> FRIST NAME: NURI\
+> LAST NAME: DEPIYANTI\
+> CITY: TANGERANG\
+> COUNTRY: INDONESIA\
+> AMT: €350.00 Euro\
+> M.T.C.N,....................\
+> SENDER'S NAME:__________    __________
+{{< /accordion >}}
+
+Gabriel hat Hugos Fragen zumindest teilweise aufgegriffen. Er nennt Banken, Supermärkte und Einkaufszentren als mögliche Western-Union-Standorte und wiederholt **Nuri Depiyanti in Tangerang, Indonesien**, als Zahlungsempfänger. Wie diese Person zur angeblichen Versicherung oder Verwahrstelle gehört, erklärt er weiterhin nicht. Auch die Frage, ob die Plastikkarte oder die angeblichen Millionen versichert sein sollen, bleibt liegen.
+
+**Nach dem Bezahlen soll es einen Beleg geben, dass bezahlt wurde.** Das wäre eine Empfangsbestätigung, kein Versicherungsnachweis. Eine Rechnung und konkrete Versicherungsbedingungen liefert die Mail ebenfalls nicht. Aber für 350 Euro darf man offenbar nicht gleich Zahlung und Erklärung erwarten.
+
+Die Millionenkarte soll nach der Zahlung direkt an Hugos Haustür kommen und noch am selben Tag Abhebungen ermöglichen. Die Anweisungen zu den Beträgen der ersten und zweiten täglichen Abhebung will Gabriel allerdings erst später schicken. Beim Bezahlen soll Hugo schon alles wissen, beim versprochenen Guthaben bitte geduldig bleiben.
+
+Und Deutsch? Weiterhin nicht im Servicepaket enthalten. **Die englischen Antworten auf deutsche Fragen belegen keinen KI-Einsatz.** Übersetzungshilfen, Textbausteine oder jemand, der deutsche Nachrichten versteht beziehungsweise übersetzt und auf Englisch antwortet, kommen ebenso infrage. Sichtbar ist vor allem die selektive Aufmerksamkeit: Zahlungsfragen bekommen Service, Nachweisfragen bekommen Nebel.
+
+## Hugo sucht die Millionenfiliale am Kiosk 🏪
+
+Hugo schickt daraufhin ein von uns generiertes Kioskbild und fragt:
+
+> Hier gibt es so einen laden, ist das der richtige?
+
+![Screenshot von Hugos Antwort an Gabriel mit der Frage nach dem richtigen Laden und einem von uns generierten Bild eines Kiosks mit Tabak, Zeitschriften und Paketshop.](/posts/2026-12-05-pius-okagba-atm-visa-card/western.webp)
+
+Nach UN, Verwahrstelle und Versicherung landet die Millionenlogistik damit gedanklich zwischen Tabak und Zeitschriften. Das generierte Bild dient als Kulisse für Hugos Rückfrage. Einen echten Western-Union-Standort haben wir damit nicht dokumentiert – die internationale Millionenabwicklung muss vorerst mit einem erfundenen Kiosk vorliebnehmen. Eine weitere Antwort steht noch aus.
 
 ## Was tun? Adresse und Geld bleiben zu Hause
 
@@ -247,4 +289,4 @@ Wer bereits bezahlt hat, sollte sofort den Zahlungsdienst kontaktieren, Nachrich
 
 ## Fazit: Fantasiemillionen, echte Vorkasse
 
-Erst Millionenversprechen, Datenforderungen und Weihnachtsdruck, jetzt 350 Euro für die angeblich versicherte Karte: Beim Guthaben bleibt alles vage, beim Kassieren wird Gabriel konkret. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Rechnung angeblich von der UN kommt.
+Erst Millionenversprechen, Datenforderungen und Weihnachtsdruck, jetzt 350 Euro für die angeblich versicherte Karte: Beim Guthaben bleibt alles vage, beim Kassieren wird Gabriel konkret. Eine versprochene Empfangsbestätigung nach der Zahlung ersetzt weder einen Versicherungsnachweis noch einen Beleg für die Millionen. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Gebühren angeblich für Versicherung und Verwahrung bestimmt sind.
