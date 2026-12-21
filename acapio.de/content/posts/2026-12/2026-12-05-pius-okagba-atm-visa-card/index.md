@@ -279,7 +279,33 @@ Hugo schickt daraufhin ein von uns generiertes Kioskbild und fragt:
 
 ![Screenshot von Hugos Antwort an Gabriel mit der Frage nach dem richtigen Laden und einem von uns generierten Bild eines Kiosks mit Tabak, Zeitschriften und Paketshop.](/posts/2026-12-05-pius-okagba-atm-visa-card/western.webp)
 
-Nach UN, Verwahrstelle und Versicherung landet die Millionenlogistik damit gedanklich zwischen Tabak und Zeitschriften. Das generierte Bild dient als Kulisse für Hugos Rückfrage. Einen echten Western-Union-Standort haben wir damit nicht dokumentiert – die internationale Millionenabwicklung muss vorerst mit einem erfundenen Kiosk vorliebnehmen. Eine weitere Antwort steht noch aus.
+Nach UN, Verwahrstelle und Versicherung landet die Millionenlogistik damit gedanklich zwischen Tabak und Zeitschriften. Das generierte Bild dient als Kulisse für Hugos Rückfrage. Einen echten Western-Union-Standort haben wir damit nicht dokumentiert – die internationale Millionenabwicklung muss vorerst mit einem erfundenen Kiosk vorliebnehmen.
+
+## Der erfundene Kiosk bekommt Gabriels Zulassung 🏪
+
+Gabriel antwortet unter dem angezeigten Namen **„Gabriel Kamsi2911“** und erklärt den Laden kurzerhand zur passenden Anlaufstelle:
+
+> That is western union office, you can go in with the receivers information I give you and use it to deposit the fee so we can proceed.
+>
+> Thanks
+>
+> Mr. Gabriel
+>
+> Secretary
+
+Sinngemäß: Das sei eine Western-Union-Filiale. Hugo könne dort mit den bereits übermittelten Empfängerangaben die Gebühr einzahlen, damit es weitergehe.
+
+**Unser generierter Kiosk hat damit Gabriels Standortprüfung bestanden.** Eine echte Filiale ist durch das Bild weiterhin nicht belegt. Für den angeblichen Sekretär reicht die Kulisse aber offenbar aus, um Hugo zur Zahlung zu schicken. Bei der Versicherung fehlen die Nachweise, beim erfundenen Laden klappt die Anerkennung dagegen ausgesprochen flott.
+
+Die Richtung bleibt dieselbe: **Hugo soll die geforderten 350 Euro an den zuvor genannten Empfänger schicken.** Einen Versicherungsnachweis oder eine Erklärung, warum die angeblichen UN-Millionen erst nach dieser Zahlung verschickt werden können, liefert auch diese Antwort nicht. Dafür weiß Gabriel jetzt immerhin, wo Hugo sein echtes Geld loswerden soll.
+
+## Hugo kündigt einen Besuch an
+
+Hugos Antwort fällt diesmal knapp aus:
+
+> ok ich schaue morgen mal vorbei
+
+Damit ist ein Besuch angekündigt. Die Millionenkarte bleibt derweil dort, wo sie sich bisher am zuverlässigsten nachweisen lässt: in Gabriels E-Mails.
 
 ## Was tun? Adresse und Geld bleiben zu Hause
 
