@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Statt eines Versicherungsnachweises wird eine Empfangsbestätigung nach der Zahlung versprochen."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Hugo berichtet von einer Betrugswarnung bei Western Union und fordert erneut einen Nachweis."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
@@ -306,6 +306,31 @@ Hugos Antwort fällt diesmal knapp aus:
 > ok ich schaue morgen mal vorbei
 
 Damit ist ein Besuch angekündigt. Die Millionenkarte bleibt derweil dort, wo sie sich bisher am zuverlässigsten nachweisen lässt: in Gabriels E-Mails.
+
+## Western Union: Betrugswarnung statt Millionensegen
+
+Hugo berichtet nun von seinem Besuch bei Western Union: Dort wollte man zunächst wissen, **für wen das Geld bestimmt ist und worum es bei der Zahlung geht**. Nach seiner Erklärung habe man die Geschichte als Betrug eingeordnet und ihm davon abgeraten, das Geld zu senden. Ausgerechnet der von Gabriel empfohlene Zahlungsweg bringt damit die Frage zurück, die der angebliche Sekretär seit Beginn umkurvt: Warum sollte Hugo dieser Geschichte glauben?
+
+Hugo ist verunsichert. Zwischen angeblicher UN-Freigabe und ausdrücklicher Betrugswarnung schreibt er seine nächste Mail an Gabriel:
+
+> **Betreff: Western Union sagt, das ist Betrug**
+>
+> Hallo Herr Gabriel,
+>
+> ich war jetzt bei Western Union. Die wollten zuerst wissen, für wen die 350 Euro sind und warum ich das Geld schicken möchte.
+>
+> Ich habe das mit der Visa-Karte, den 5,75 Millionen Dollar und der Gebühr für Aufbewahrung und Versicherung erklärt. Daraufhin haben die gesagt, das sei Betrug, und mir ausdrücklich davon abgeraten, das Geld zu senden.
+>
+> Jetzt bin ich total verunsichert. Sie sagen, alles ist von den Vereinten Nationen und genehmigt. Western Union sagt, ich soll auf keinen Fall bezahlen. Ich wollte eigentlich nur eine Karte abholen und stehe jetzt zwischen UNO und Kiosk.
+>
+> Warum geht das Geld an Nuri Depiyanti und nicht direkt an die Versicherung? Können Sie mir bitte einen richtigen Nachweis schicken, den ich dort vorzeigen und prüfen lassen kann?
+>
+> Ich habe erst einmal nichts bezahlt. Bitte erklären Sie mir das auf Deutsch. Bei 350 Euro möchte ich verstehen, was passiert.
+>
+> Viele Grüße\
+> Hugo
+
+**Die 350 Euro bleiben vorerst bei Hugo.** Gabriel soll endlich einen überprüfbaren Nachweis liefern. Eine weitere feierliche Versicherung, dass die Versicherung versichert sei, dürfte die Rückfragen kaum erledigen.
 
 ## Was tun? Adresse und Geld bleiben zu Hause
 
