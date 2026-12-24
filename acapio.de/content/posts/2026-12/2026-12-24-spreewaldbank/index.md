@@ -35,6 +35,8 @@ Weiter unten wird es minutengenau: **Bis zum 27. Dezember 2026, 10:27 Uhr** soll
 
 Das ist durchaus gut gemacht: verständliches Deutsch, sachlicher Ton und eine Aufgabe, die nach gewöhnlicher Firmenverwaltung klingt. Die persönliche Ansprache verstärkt diesen Eindruck. **Woher die Firmendaten stammen, lässt sich daraus nicht ablesen.** Ein korrekter Name belegt weder einen Datenabfluss noch einen echten Bankkontakt.
 
+Auch der Mail-Absender trägt Bankkostüm: `kundenservice@mail.volksbank-raiffeisenbank.de.05d7.ebourget.com`. Entscheidend ist dabei **`ebourget[.]com`** – der lange Bankname davor ist lediglich eine vorgeschaltete Unteradresse. Laut Mailheadern wurde die Nachricht über **Amazon SES**, einen Versanddienst von Amazon, verschickt. Zum vermeintlichen Banking geht es über das angehängte PDF `Zahlungsverkehr_Pruefung_9WYWDD5Y.pdf`. Besonders raffiniert ist der mitgelieferte „Sicherheitshinweis“: Es sei keine Überweisung erforderlich; PIN, TAN und Kartennummer solle man nur bei Anmeldung beziehungsweise Freigabe eingeben. Das klingt verantwortungsbewusst und macht die gewünschte Dateneingabe scheinbar unbedenklich. **Die Falle liefert ihre eigene Sicherheitsbelehrung gleich mit.** Man möchte schließlich nicht, dass die Zugangsdaten im falschen Feld landen.
+
 ## Die Bank steht vorne, die Falle dahinter 🎣
 
 Der dokumentierte Link führt zu einer nachgebauten Banking-Anmeldung unter:

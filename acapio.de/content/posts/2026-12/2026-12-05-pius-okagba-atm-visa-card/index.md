@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Hugo berichtet von einer Betrugswarnung bei Western Union und fordert erneut einen Nachweis."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Als Hugo von einer Betrugswarnung bei Western Union berichtet, soll er sie ignorieren und notfalls zu MoneyGram wechseln."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
@@ -331,6 +331,47 @@ Hugo ist verunsichert. Zwischen angeblicher UN-Freigabe und ausdrücklicher Betr
 > Hugo
 
 **Die 350 Euro bleiben vorerst bei Hugo.** Gabriel soll endlich einen überprüfbaren Nachweis liefern. Eine weitere feierliche Versicherung, dass die Versicherung versichert sei, dürfte die Rückfragen kaum erledigen.
+
+## Western Union warnt? Dann eben zum nächsten Schalter 🙃
+
+Am **23. Dezember 2026** antwortet Gabriel. Einen Nachweis hat er weiterhin nicht, dafür eine Erklärung: Western Union hat keine Ahnung.
+
+{{< accordion title="Vollständige Nachricht anzeigen" >}}
+> Dear, any business that one is not informed properly the person must be ignorant of it. In this life one person most know know it all. Those at western union don't know about the compensation fund from United Nations and they will not understand it even if you explained it to them.
+>
+> Listen, you fee has to be send to  Nuri the financial department section manager. This is her name and she is the right person to receive it. The payment has to be today or tomorrow because if you fail to pay then it will be on 28th December which is only one day work. I advise you to let them think what they want but go ahead ask them to make the transfer. If Western Union refused then go to the MoneyGram Transfer office to send it.
+>
+> Thanks
+>
+> Mr. Gabriel
+{{< /accordion >}}
+
+**Hugo soll die Betrugswarnung ignorieren und trotzdem zahlen. Wenn Western Union ablehnt, eben bei MoneyGram.** Der Betrugsverdacht bleibt, nur der Schalter soll wechseln.
+
+Nuri Depiyanti wird nebenbei zur angeblichen Bereichsleiterin der Finanzabteilung befördert. Nachweis? Weiterhin keiner. Dafür soll Hugo heute oder morgen zahlen, sonst gehe es erst am 28. Dezember weiter. **Gabriels Personal bekommt Titel, Hugo bekommt Fristen. Belege bekommt niemand.**
+
+Die [UN warnen ausdrücklich vor solchen angeblichen ATM-Karten und Paketfreigaben gegen Gebühren](https://www.un.org/about-us/fraud-alert). So viel zum Thema: Die anderen haben keine Ahnung.
+
+## Hugos Antwortentwurf: Bitte erst die UN einarbeiten
+
+Für Hugos nächste Antwort haben wir diesen Entwurf vorbereitet:
+
+> Hallo Herr Gabriel,
+>
+> danke, jetzt verstehe ich: Western Union versteht es nicht, ich verstehe es nicht, aber bezahlen soll ich.
+>
+> Auf der offiziellen UN-Webseite steht allerdings eine Warnung vor angeblichen Millionen auf ATM-Karten und Paketgebühren. Wissen die Vereinten Nationen auch nichts von Ihrem UN-Fonds?
+>
+> Bitte klären Sie das zuerst intern. Ich kann unmöglich zwischen Ihnen, Western Union und den Vereinten Nationen die gesamte Einarbeitung übernehmen.
+>
+> Nuri ist jetzt also Finanzabteilungsleiterin. Dann kann sie mir bestimmt eine ordentliche Rechnung schicken. Mein Hund Bodo ist bei uns Leiter der Grundstücksüberwachung, aber dadurch wird sein Futter auch nicht zur Behördengebühr.
+>
+> Die 350 Euro bleiben hier, bis Ihre Unterlagen vollständiger sind als die Stellenbeschreibungen Ihrer Mitarbeiter.
+>
+> Bitte auf Deutsch antworten. Englisch hat uns bisher hauptsächlich neue Abteilungen gebracht.
+>
+> Viele Grüße\
+> Hugo
 
 ## Was tun? Adresse und Geld bleiben zu Hause
 

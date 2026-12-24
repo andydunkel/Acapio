@@ -490,14 +490,26 @@ Jetzt verschärft Hugo den Ton und baut seine gespielte Bankgeschichte aus: **Ba
 
 Ausgerechnet Hugo, den die Gegenseite zuvor selbst als Betrüger beschimpft hatte, verlangt nun Rechenschaft. Ob die angebliche Stiftung darauf mehr zu bieten hat als die nächste Zahlungsaufforderung, wird sich zeigen.
 
-## Fazit: Die Nächstenliebe scheitert an der Rückfrage 📻
+## Die Stiftung verlangt einen Kassensturz – die Katze prüft mit 🐱💶
 
-550.000 Dollar verschenken? Selbstverständlich! Rosen, Herzchen und Gottes Segen? Alles inklusive! Ein paar Fragen zum Zahlungsempfänger beantworten? Da stößt die internationale Wohltätigkeit dann leider an ihre Kapazitätsgrenzen. Seit Hugos letzter Nachricht herrscht Funkstille. Auch unsere Nachfrage bleibt unbeantwortet. Offenbar funktioniert die Verbindung nach oben zuverlässiger als die zum eigenen Postfach.
+Ganz vorbei ist die internationale Wohltätigkeit dann doch noch nicht. Hugo meldet sich mit einer kurzen Nachricht:
 
-Ob Hugos erfundene Bank-und-Polizei-Geschichte zu viel des Guten war, wissen wir nicht. Vorher lief der Kundenservice jedenfalls tadellos: neue Zahlungsdaten, freundliche Erinnerungen und zwischendurch die Beschimpfung als Betrüger. **Nur die versprochene Spende hatte ständig technische Schwierigkeiten. Die Vorkasse dagegen war jederzeit empfangsbereit.**
+> Ich habs bar, und nun?
 
-Unterm Strich bleibt ein klassischer Vorschussbetrug: Eine große Geldsumme dient als Köder, dafür sollen erst Gebühren fließen. Dazu wollte die angebliche „Maureen“ persönliche Daten und einen Ausweis-Scan. Als Hugo Erklärungen statt eines Zahlungsbelegs lieferte, ging der Stiftung offenbar das Briefpapier aus.
+Und siehe da: Sobald Bargeld ins Gespräch kommt, funktioniert auch das Postfach wieder. Die angebliche „Maureen“ antwortet:
 
-**Hugo hat keinen Cent überwiesen und keinen Ausweis geschickt.** Die Hebebühne muss warten, aber immerhin wurden aus seinen 1.457 Euro keine Spenden an die Abteilung „Vertrauen Sie mir“.
+> Kannst du ein Foto von dem Bargeld machen? Danke.
 
-Die wichtigste Schutzmaßnahme: **Keine Vorkasse für versprochene Geldgeschenke und keine Ausweiskopien an unbekannte Absender.** Gottes Segen ersetzt keine Erklärung zum Zahlungsempfänger. 🌹
+550.000 Dollar versprechen geht ohne belastbaren Nachweis. Aber bei Hugos Bargeld möchte man es dann doch etwas genauer wissen. **Vertrauen ist gut, ein Foto vom Geld der anderen ist besser.**
+
+Hugo liefert das gewünschte Bild: einen Fächer aus 50-Euro-Scheinen, dahinter eine Katze mit ausgesprochen prüfendem Blick. Die angebliche Stiftung hat ihre Seriosität bislang vor allem selbst bescheinigt. Hugo hat immerhin schon eine flauschige Rechnungsprüfung organisiert.
+
+![E-Mail-Verlauf: Die angebliche Maureen fordert ein Bargeldfoto an; Hugo antwortet mit einem Foto von 50-Euro-Scheinen und einer Katze.](bargeld.webp)
+
+Eine Erklärung zu Siegfried oder zu Hugos gespielter Bank-und-Polizei-Geschichte enthält die sichtbare Antwort nicht. Stattdessen soll Hugo zeigen, was bei ihm zu holen sein könnte.
+
+## Fazit: Für die Spende reicht Vertrauen, fürs Bargeld braucht es ein Foto 💸
+
+Auf Fragen zum Zahlungsempfänger gibt es keine klare Antwort. Auf die Aussicht auf Bargeld dagegen schon. Die angeblichen 550.000 Dollar bleiben ein Versprechen – Hugos Geld soll bitte schon einmal fotogen bereitliegen.
+
+**Hugo hat weiterhin keinen Cent überwiesen und keinen Ausweis geschickt.** Die wichtigste Schutzmaßnahme bleibt: keine Vorkasse für versprochene Geldgeschenke und keine Ausweiskopien an unbekannte Absender. Auch dann nicht, wenn die angebliche Wohltäterin zwischendurch freundlich „Danke“ sagt.
