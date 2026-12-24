@@ -92,10 +92,20 @@ Das spricht stark für **Browser-in-the-Browser-Phishing**: Ein Browserfenster w
 
 Das naheliegende Ziel sind die **Google-Zugangsdaten und damit möglicherweise der YouTube-Kanal**. Eine erfolgreiche Übernahme ist in diesem Fall nicht dokumentiert.
 
+## Unser Video zum Fall
+
+Hier findet ihr unser Video zum Fall:
+
+{{< youtube "IrHrJCMqkqY" >}}
+
+Außerdem: [Ein weiteres Video zum Thema auf YouTube](https://www.youtube.com/watch?v=ms7i3NuO0oE).
+
 ## Was tun? Den Login nicht zur Stellungnahme machen
 
 * **Keine Zugangsdaten, Bestätigungscodes oder Lizenzunterlagen über dieses Portal eingeben beziehungsweise hochladen.** Die Mail als Phishing melden.
 * **YouTube Studio unabhängig öffnen** und beim betroffenen Video nach Ansprüchen schauen. [YouTube beschreibt die Prüfung hier](https://support.google.com/youtube/answer/6013276?hl=de). Ein fehlender Eintrag widerlegt nicht jede externe Rechteforderung; klären lässt sich eine solche über selbst recherchierte offizielle Kontaktwege.
 * **Schon ein Passwort eingegeben?** Direkt über das echte Google-Konto das Passwort ändern und unbekannte Sitzungen sowie Änderungen an den Sicherheitseinstellungen prüfen. Google bietet eine [Anleitung bei verdächtiger Kontoaktivität](https://support.google.com/accounts/answer/140921?hl=de) und [Hilfe für gehackte YouTube-Kanäle](https://support.google.com/youtube/answer/76187?hl=de).
+
+Zur Prüfung der Google-Logins findet ihr bei uns im eKiwi-Blog die passende Anleitung: [Google-Konto gehackt? Angemeldete Geräte und Zugriffe prüfen](https://ekiwi-blog.de/71906/google-konto-gehackt-angemeldete-geraete-und-zugriffe-pruefen/).
 
 **Fazit:** Echtes Video, geliehene Firmennamen und ein Aktenzeichen ergeben noch keinen echten Rechtsfall. Wer einen Musikvorwurf klären möchte, sollte dafür nicht erst sein Google-Passwort an der Garderobe abgeben.
