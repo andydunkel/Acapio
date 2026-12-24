@@ -120,8 +120,9 @@ local_archive=$(mktemp "${TMPDIR:-/tmp}/acapio-XXXXXXXXXX.tar.gz")
 deployment_id=$(basename -- "$local_archive")
 deployment_id=${deployment_id#acapio-}
 deployment_id=${deployment_id%.tar.gz}
-remote_archive=".acapio-$deployment_id.tar.gz"
-remote_stage=".acapio-$deployment_id"
+# SSH kann in einem nicht beschreibbaren Verzeichnis wie / starten.
+remote_archive="/tmp/.acapio-$deployment_id.tar.gz"
+remote_stage="/tmp/.acapio-$deployment_id"
 
 printf '\n2/3 Build komprimieren und per SSH uebertragen ...\n'
 tar -czf "$local_archive" -C "$public_directory" . || fail 'Das Build-Archiv konnte nicht erstellt werden.'

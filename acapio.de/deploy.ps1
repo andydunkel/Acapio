@@ -143,8 +143,9 @@ if (-not (Test-Path -LiteralPath (Join-Path $publicDirectory 'index.html') -Path
 
 $deploymentId = [Guid]::NewGuid().ToString('N')
 $localArchive = Join-Path ([IO.Path]::GetTempPath()) "acapio-$deploymentId.tar.gz"
-$remoteArchive = ".acapio-$deploymentId.tar.gz"
-$remoteStage = ".acapio-$deploymentId"
+# SSH kann in einem nicht beschreibbaren Verzeichnis wie / starten.
+$remoteArchive = "/tmp/.acapio-$deploymentId.tar.gz"
+$remoteStage = "/tmp/.acapio-$deploymentId"
 
 try {
     Write-Host ''
