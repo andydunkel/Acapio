@@ -508,8 +508,40 @@ Hugo liefert das gewünschte Bild: einen Fächer aus 50-Euro-Scheinen, dahinter 
 
 Eine Erklärung zu Siegfried oder zu Hugos gespielter Bank-und-Polizei-Geschichte enthält die sichtbare Antwort nicht. Stattdessen soll Hugo zeigen, was bei ihm zu holen sein könnte.
 
-## Fazit: Für die Spende reicht Vertrauen, fürs Bargeld braucht es ein Foto 💸
+## Heiligabend mit Zahlungsauftrag 🎄💸
 
-Auf Fragen zum Zahlungsempfänger gibt es keine klare Antwort. Auf die Aussicht auf Bargeld dagegen schon. Die angeblichen 550.000 Dollar bleiben ein Versprechen – Hugos Geld soll bitte schon einmal fotogen bereitliegen.
+Am **24. Dezember 2026** antwortet die angebliche „Maureen“ auf Hugos Bargeldfoto: Die **1.457 Euro** sollen wieder nach Italien. Alternativ wären MoneyGram oder Western Union recht. Die Wohltätigkeit bleibt beim Kassieren flexibel.
+
+Die Nachricht vollständig, lediglich der Name der angegebenen Kontoinhaberin wurde entfernt:
+
+{{< accordion title="Vollständige Nachricht vom 24. Dezember 2026 anzeigen" >}}
+> Guten Tag, ich habe Ihre Nachricht sowie den verfügbaren Barbetrag erhalten. Ich schlage vor, dass Sie mit dem Bargeld zu einer Bank oder einer anderen geeigneten Stelle in Ihrer Nähe gehen und dort angeben, dass Sie den Betrag von 1.457 € auf das unten genannte Bankkonto überweisen möchten. Alternativ können Sie dort auch nachfragen, ob eine Überweisung per MoneyGram oder Western Union möglich ist. Bitte prüfen Sie dies und geben Sie mir kurz Rückmeldung, damit ich Ihnen gegebenenfalls die Zahlungsdaten für MoneyGram zukommen lassen kann. Vielen Dank.
+>
+> IBAN: IT43E0760111800001078943436
+>
+> BIC/SWIFT-Code: BPPIITRRXXX
+>
+> Kontoinhaberin: [Name entfernt]
+>
+> Poste Italiane, Via XX Settembre 53, Schio (Vicenza), 36015
+>
+> Ich erwarte umgehend Ihre Rückmeldung dazu, welche Zahlungsmethode Sie für die Anzahlung wählen möchten.
+{{< /accordion >}}
+
+Eine Erklärung zu Siegfried fehlt weiterhin. Stattdessen darf Hugo die Zahlungsmethode wählen. Selbst die gesamten **1.457 Euro** heißen wieder „Anzahlung“ – die Buchhaltung bleibt so beweglich wie die Kontenauswahl.
+
+Die 550.000 Dollar reisen weiterhin nur als Versprechen durchs Postfach. Nur Hugos Geld soll endlich das Haus verlassen. **Keine Vorkasse für angebliche Geldgeschenke – auch nicht zu Weihnachten.**
+
+### Hugo schickt die Überweisung in die Feiertagspause 🎄
+
+Hugo vertröstet die angebliche Wohltäterin auf nächste Woche:
+
+> Hallo, alles klar, hier ist gerade Feiertag, ich gehe dann nächste Woche zur Bank.
+
+Der angekündigte Bankbesuch gehört weiterhin zum gespielten Mitmachen. Eine Zahlung ist nicht geplant – die nächste Ausrede hat noch bis nächste Woche Zeit.
+
+## Fazit: Die Konten wechseln, die Vorkasse bleibt 💸
+
+Italienisches Postkonto, deutsche Kreissparkasse, wieder Italien oder gleich ein Geldtransferdienst: Die Zahlungswege wechseln, die Erklärung fehlt. Die angeblichen 550.000 Dollar bleiben ein Versprechen – echtes Geld soll ausschließlich Hugo liefern.
 
 **Hugo hat weiterhin keinen Cent überwiesen und keinen Ausweis geschickt.** Die wichtigste Schutzmaßnahme bleibt: keine Vorkasse für versprochene Geldgeschenke und keine Ausweiskopien an unbekannte Absender. Auch dann nicht, wenn die angebliche Wohltäterin zwischendurch freundlich „Danke“ sagt.

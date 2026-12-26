@@ -14,7 +14,7 @@ categories:
   - "Scam"
 thumbnail: "atm.webp"
 url: "posts/2026-12-05-pius-okagba-atm-visa-card"
-summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar. Für Verwahrung und Versicherung sollen vorab 350 Euro fließen. Als Hugo von einer Betrugswarnung bei Western Union berichtet, soll er sie ignorieren und notfalls zu MoneyGram wechseln."
+summary: "Ein angeblicher Reverend Pius Okagba verspricht Hugo eine Visa-Karte mit 5,75 Millionen US-Dollar gegen 350 Euro Vorkasse. Sein angeblicher Sekretär Gabriel will Warnungen übergehen und droht schließlich mit Rückgabe der Karte. Hugo kontert im Antwortentwurf mit erfundener Finanzamt-Bürokratie."
 ---
 
 Eine **Visa-Karte mit angeblich 5,75 Millionen US-Dollar** liegt für Hugo bereit. Als Dank für seine Mithilfe bei einem Millionengeschäft, von dem die Mail erstaunlich wenig Konkretes zu berichten weiß. Ein angeblicher **Reverend Pius Okagba** habe inzwischen mit einem neuen Partner aus Island alles geregelt. Für die Übergabe sei er leider zu beschäftigt. Millionen verschenken geht noch zwischen zwei Terminen, den Versand muss der Assistent machen. 💳
@@ -354,7 +354,7 @@ Die [UN warnen ausdrücklich vor solchen angeblichen ATM-Karten und Paketfreigab
 
 ## Hugos Antwortentwurf: Bitte erst die UN einarbeiten
 
-Für Hugos nächste Antwort haben wir diesen Entwurf vorbereitet:
+Nach Gabriels Nachricht vom 23. Dezember hatten wir diesen Antwortentwurf vorbereitet:
 
 > Hallo Herr Gabriel,
 >
@@ -373,6 +373,45 @@ Für Hugos nächste Antwort haben wir diesen Entwurf vorbereitet:
 > Viele Grüße\
 > Hugo
 
+## Heiligabend in der Finanzabteilung: Zahlen oder vergessen 🎄
+
+Am **24. Dezember 2026** meldet sich der Kontakt unter dem angezeigten Namen **„Gabriel Kamsi2911“** erneut. Diesmal erklärt er seine Sprachprobleme, wiederholt Nuris angebliche Führungsposition und verliert bei der Frage nach Unterlagen hörbar die Geduld:
+
+> Hello Hugo, first of all, I'm not from Germany and I can write your language but I used Google translate to read your message.
+> I'm from Indonesia and the name Nuri is a zonal office finance head here in Jakarta. I don't know the documents you need because I'm aware that Rev. Pius has sent you the approval of your fund.
+> If you feels that €350.00 Euro is too much for you to pay to get your ATM Visa Card then forget it. I'm doing what I was authorized to do. If you fail it will be return to the bank.
+> Thanks
+> Mr. Gabriel
+
+Gabriel erklärt, er komme aus Indonesien und habe Hugos Nachricht mit Google Translate gelesen. Im selben Satz schreibt er allerdings „I can write your language“ – er könne Hugos Sprache schreiben. Vermutlich fehlt dort ein „not“. Die Übersetzungshilfe ist jedenfalls schon im Einsatz, nur bei einer verständlichen Antwort auf die Belegfrage hat sie offenbar Betriebsferien.
+
+**Nuri sei nun Finanzchefin eines Regionalbüros in Jakarta.** Welche Dokumente Hugo brauche, wisse Gabriel nicht; Reverend Pius habe doch bereits die Freigabe geschickt. Dabei hatte Hugo ausdrücklich nach einer Rechnung, einem Versicherungsnachweis und einem überprüfbaren Beleg gefragt. Die angebliche Freigabe der Millionen erklärt weder, wer die 350 Euro abrechnet, noch, was dafür versichert sein soll. Ein neuer Titel für Nuri schließt diese Lücke ebenfalls nicht. Die Personalakte wird dicker, der Belegordner bleibt leer.
+
+Dann kippt der Ton: Wenn Hugo die 350 Euro zu viel seien, solle er es eben vergessen. Ohne Zahlung werde die Karte an die Bank zurückgegeben. **Aus „schnell bezahlen“ wird „sonst ist alles weg“.** Das soll Hugo offenbar dazu bringen, den vermeintlichen Millionenverlust zu fürchten, statt weiter nach der echten Vorauszahlung zu fragen. Welche Bank gemeint ist, verrät Gabriel nicht. Millionenkarte, UN-Fonds, Finanzchefin – aber für eine Rechnung ist leider niemand zuständig.
+
+## Hugos neuer Antwortentwurf: Jetzt hängt das Land über 🗂️
+
+Gabriel hat Fantasiemillionen und wechselnde Zuständigkeiten im Angebot. Hugo setzt im nächsten **Antwortentwurf** eine erfundene bürokratische Hürde dagegen: den „multifunktionalen Länderüberhang“. **Der Begriff und der behauptete Anruf beim Finanzamt gehören zur Scambaiting-Geschichte; eine echte steuerliche Vorschrift wird damit nicht beschrieben.**
+
+> Hallo Herr Gabriel,
+>
+> danke für die Erklärung. Es geht nicht darum, ob mir 350 Euro zu viel sind. Ich muss nur vorher die Unterlagen zusammenhaben. Wenn Nuri die Finanzchefin ist, bin ich bei ihr damit bestimmt richtig.
+>
+> Ich habe inzwischen mit dem Finanzamt telefoniert. Dort wurde mir gesagt, dass bei größeren Summen, die auf Gegenseitigkeit über Ländergrenzen hinweg stattfinden, ein Beleg und ein Steuerbescheid für den multifunktionalen Länderüberhang vorliegen müssen. Ich schicke 350 Euro nach Indonesien und bekomme 5,75 Millionen Dollar nach Deutschland. Damit geht es ja in beide Richtungen.
+>
+> Bitte schicken Sie mir deshalb den Beleg über die Freigabe der 5,75 Millionen Dollar, die Rechnung für die 350 Euro mit Aufteilung zwischen Aufbewahrung und Versicherung und den Steuerbescheid für den multifunktionalen Länderüberhang auf Gegenseitigkeit. Auf den Unterlagen sollte stehen, welche Stelle sie ausgestellt hat und wofür Nuri das Geld entgegennimmt.
+>
+> Bitte lassen Sie Nuri auch prüfen, welches Land dabei überhängt und ob ich dafür noch ein gesondertes Formular brauche. Ich möchte wegen einer Plastikkarte nicht versehentlich einen offenen Länderüberhang beim Finanzamt haben.
+>
+> Schicken Sie die Karte bitte noch nicht an die Bank zurück. Wenn das Geld dann wieder in die andere Richtung geht, wird die Gegenseitigkeit womöglich noch komplizierter.
+>
+> Bitte auf Deutsch antworten. Google Translate haben Sie ja schon gefunden.
+>
+> Viele Grüße\
+> Hugo
+
+Damit liegt die nächste Formalität ausnahmsweise auf Gabriels Schreibtisch. **Diese Antwort ist bislang nur vorbereitet.** Für echte Empfänger solcher Mails gilt: Auch ein nachgereichtes Dokument macht aus dem Geldversprechen keinen verlässlichen Anspruch. Die [UN warnen selbst vor angeblichen ATM-Karten und Paketfreigaben gegen Gebühren](https://www.un.org/about-us/fraud-alert).
+
 ## Was tun? Adresse und Geld bleiben zu Hause
 
 Wer eine solche Nachricht bekommt, sollte **nicht antworten, keine persönlichen Daten schicken und keine Gebühren für das versprochene Guthaben zahlen**. Die Mail lässt sich als Spam melden und der Absender blockieren. Auch die [Polizei rät bei solchen Geldversprechen ausdrücklich davon ab, Telefonnummern, Adressen oder Kontodaten weiterzugeben](https://www.polizei-beratung.de/themen-und-tipps/betrug/gewinnversprechen/).
@@ -381,4 +420,4 @@ Wer bereits bezahlt hat, sollte sofort den Zahlungsdienst kontaktieren, Nachrich
 
 ## Fazit: Fantasiemillionen, echte Vorkasse
 
-Erst Millionenversprechen, Datenforderungen und Weihnachtsdruck, jetzt 350 Euro für die angeblich versicherte Karte: Beim Guthaben bleibt alles vage, beim Kassieren wird Gabriel konkret. Eine versprochene Empfangsbestätigung nach der Zahlung ersetzt weder einen Versicherungsnachweis noch einen Beleg für die Millionen. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und die Gebühren angeblich für Versicherung und Verwahrung bestimmt sind.
+Erst Millionenversprechen, Datenforderungen und Weihnachtsdruck, dann 350 Euro für die angeblich versicherte Karte. Als Hugo Belege verlangt, soll er Warnungen ignorieren oder die Millionen eben vergessen. Beim Guthaben bleibt alles vage, beim Kassieren wird Gabriel konkret. **Keine persönlichen Daten und kein Geld für solche Millionenversprechen.** Auch dann nicht, wenn das Plastik auf DHL-Gelb liegt und angeblich die Finanzchefin persönlich zuständig ist.
